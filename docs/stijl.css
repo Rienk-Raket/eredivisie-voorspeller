@@ -1,0 +1,124 @@
+/* Stijl van de webapp: dezelfde kleuren als de iPhone-widget.
+   Kleinste letter is 15px. Dat is iets meer dan 11 pt (14,7px). */
+:root {
+  --wit: #ffffff;
+  --zacht: #c4d6ca;
+  --groen: #4ade80;
+  --vlak: rgba(255, 255, 255, .09);
+  --vlak-club: rgba(74, 222, 128, .24);
+  --lijn: rgba(255, 255, 255, .2);
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: #000; color-scheme: dark; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  min-height: 100vh;
+  max-width: 1000px;
+  margin: 0 auto;
+  /* env(...) houdt ruimte vrij voor de randen van het iPhone-scherm */
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+           max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--wit);
+}
+body::before {                      /* verloop van donkergroen naar zwart */
+  content: ""; position: fixed; inset: 0; z-index: -1;
+  background: linear-gradient(#0b5d34, #052a18 55%, #000);
+}
+h1 { font-size: 22px; line-height: 1.2; }
+h2 { font-size: 22px; margin: 20px 0 4px; }
+h3 { font-size: 18px; }
+.zacht, small { color: var(--zacht); font-size: 15px; }
+.groen { color: var(--groen); }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--wit); outline-offset: 2px;
+}
+
+/* ---------- Kop en menu ---------- */
+.kop { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; }
+#versheid { font-size: 15px; color: var(--zacht); }
+.keuze { display: flex; align-items: center; gap: 10px; margin: 14px 0; }
+.keuze label { font-weight: 600; }
+select {
+  flex: 1; max-width: 360px; min-width: 0; min-height: 44px; padding: 0 12px;
+  font: inherit; font-size: 17px; font-weight: 600;   /* onder 16px zoomt de iPhone in bij een tik */
+  color: var(--wit); background: #14492f; border: 1px solid var(--lijn); border-radius: 10px;
+}
+nav { display: flex; gap: 2px; overflow-x: auto; border-bottom: 1px solid var(--lijn); }
+nav a {
+  flex: 1 0 auto; min-height: 44px; padding: 10px 6px; text-align: center;
+  font-size: 15px; color: var(--zacht); text-decoration: none; border-bottom: 3px solid transparent;
+}
+nav a[aria-current] { color: var(--wit); font-weight: 700; border-color: var(--groen); }
+
+/* ---------- Blokken ---------- */
+.vlak { background: var(--vlak); border-radius: 12px; padding: 14px; margin-top: 12px; }
+.waarschuwing { border: 1px solid var(--wit); }
+button {
+  min-height: 44px; padding: 8px 16px; margin-top: 12px; font: inherit; font-weight: 600; cursor: pointer;
+  color: var(--wit); background: #14492f; border: 1px solid var(--lijn); border-radius: 10px;
+}
+.logo { width: 24px; height: 24px; flex: none; object-fit: contain; }
+.letters {                          /* vervangt een logo dat niet laadt */
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 24px; flex: none; font-size: 15px; font-weight: 700; color: var(--zacht);
+}
+.club { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.eigen { font-weight: 700; }
+
+/* ---------- Duels ---------- */
+.kaarten { list-style: none; padding: 0; display: grid; gap: 12px; margin-top: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.kaarten > .vlak { margin: 0; }
+.ploegen > span { display: flex; align-items: center; gap: 8px; }
+.ploegen small { font-weight: 400; }
+.ploegen { display: grid; gap: 4px; margin: 6px 0 12px; font-size: 18px; font-weight: 600; }
+.kansen { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; }
+.kansen div:nth-child(2) { text-align: center; }
+.kansen div:nth-child(3) { text-align: right; }
+.kansen b { display: block; font-size: 26px; line-height: 1.1; }
+.balk { display: flex; gap: 3px; height: 12px; margin: 8px 0 12px; }
+.balk i { border-radius: 2px; min-width: 2px; }
+.balk i:nth-child(1) { background: var(--groen); }
+.balk i:nth-child(2) { background: #d1d5db; }
+.balk i:nth-child(3) { background: #7d8694; }
+dl.feiten { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
+dl.feiten dt { color: var(--zacht); font-size: 15px; }
+dl.feiten dd { text-align: right; font-weight: 600; }
+dl.feiten dd small { display: block; font-weight: 400; }
+
+/* ---------- Tegels ---------- */
+.tegels { display: grid; gap: 10px; margin-top: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.tegels .vlak { margin: 0; }
+.tegels b { display: block; font-size: 28px; line-height: 1.2; }
+
+/* ---------- Tabellen ---------- */
+.schuif { overflow-x: auto; margin-top: 12px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 6px; text-align: right; font-size: 16px; font-weight: 400; border-bottom: 1px solid var(--lijn); }
+thead th { font-size: 15px; color: var(--zacht); vertical-align: bottom; }
+.links { text-align: left; }
+tr.gekozen { background: var(--vlak-club); }
+tr.gekozen > * , td.punten { font-weight: 700; }
+th.zone { text-align: left; padding-top: 16px; font-size: 15px; font-weight: 600; color: var(--groen); }
+.smal { display: block; color: var(--zacht); font-size: 15px; font-weight: 400; }
+.breed { display: none; }
+@media (max-width: 639px) {         /* clubnaam blijft staan als je de tabel opzij schuift */
+  .seizoentabel th.links { position: sticky; left: 0; background: #08361f; }
+  .seizoentabel tr.gekozen th.links { background: #165434; }
+}
+@media (min-width: 640px) {         /* vanaf een tablet past de hele stand naast elkaar */
+  .smal { display: none; }
+  .breed { display: table-cell; }
+}
+
+/* ---------- Trackrecord ---------- */
+.uitslagen { list-style: none; padding: 0; margin-top: 8px; }
+.uitslagen li { display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 8px 0; border-bottom: 1px solid var(--lijn); }
+.uitslagen li > b { white-space: nowrap; }
+.terugtest { border: 2px dashed var(--zacht); background: none; margin-top: 24px; }
+.terugtest h2, .echt h2 { margin-top: 6px; }
+.label { display: inline-block; padding: 2px 10px; border: 1px solid currentColor; border-radius: 99px; font-size: 15px; font-weight: 600; }
+summary { min-height: 44px; padding: 10px 0; font-weight: 600; cursor: pointer; }
+footer { margin-top: 28px; color: var(--zacht); font-size: 15px; }
+footer p { margin-top: 6px; }

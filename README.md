@@ -1,9 +1,10 @@
 # Eredivisie-voorspeller met FC Groningen-widget
 
-Elke ochtend rekent GitHub gratis de kansen voor alle Eredivisie-duels uit. De widget op je iPhone laat FC Groningen zien.
+Elke ochtend rekent GitHub gratis de kansen voor alle Eredivisie-duels uit. De widget op je iPhone laat FC Groningen zien. De webapp toont alle clubs en duels: https://rienk-raket.github.io/eredivisie-voorspeller/
 
 ```
 Python (dagelijks op GitHub)  ->  voorspellingen.json  ->  widget op je iPhone
+                                                   ->  webapp in je browser
 ```
 
 ## Installeren
@@ -55,6 +56,24 @@ Een rood kruis? Klik erop en lees de laatste regels. Bij "Onbekende clubnaam" ze
 
 Elke soort widget onthoudt zijn eigen weergave. Vul je twee keer hetzelfde in, dan bladeren die twee samen.
 
+## De webapp
+
+Open https://rienk-raket.github.io/eredivisie-voorspeller/ in Safari of een andere browser. Je hoeft niets te installeren. Kies bovenin een club of **Alle clubs**; die keuze wordt onthouden.
+
+| Weergave | Wat je ziet |
+|---|---|
+| Duels | komende duels met kansen, verwachte goals, top 3 scores en zekerheid |
+| Stand | de volledige stand, met de plekken voor Europa, play-offs en degradatie |
+| Seizoen | kans op titel, Europa, nacompetitie en degradatie, verwachte plek en punten |
+| Trackrecord | echte voorspellingen, en apart daaronder de terugtest |
+| Model | hoe goed het model was op oude seizoenen |
+
+**Als app op je beginscherm:** tik in Safari op de deelknop en kies **Zet op beginscherm**.
+
+Na het eerste bezoek opent de webapp ook zonder internet. Je ziet dan de laatste data met **oud** erbij.
+
+Zelf iets aanpassen? Bekijk het resultaat op je computer met `python -m http.server -d docs` en open http://localhost:8000. Dubbelklikken op `index.html` werkt niet, want dan mag de browser de voorspellingen niet lezen.
+
 ## Wat betekent wat?
 
 - **Zekerheid**: de hoogste van de drie kansen. Laag is onder 45%, midden 45-65%, hoog vanaf 65%.
@@ -86,7 +105,7 @@ Het aantal Europese plekken kan veranderen. Pas dan `REGELS` in `motor/seizoen.p
 |---|---|
 | `motor/` | rekenmodel, databronnen en dagelijkse taak |
 | `widget/` | het script voor Scriptable |
-| `docs/` | wat online komt: voorspellingen en testresultaten |
+| `docs/` | wat online komt: de webapp (`index.html`, `stijl.css`, `app.js`, `sw.js`), voorspellingen en testresultaten |
 | `data/` | archief met voorspellingen en de odds van vandaag |
 | `tests/` | controles: `python -m pytest tests` en `node tests/test_widget.mjs` |
 
