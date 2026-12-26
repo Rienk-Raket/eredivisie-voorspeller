@@ -1,0 +1,370 @@
+{
+ "gemaakt": "2026-12-26",
+ "test_vanaf": "2023/24",
+ "test_tot_en_met": "2026-12-20",
+ "aantal_keuzeduels": 918,
+ "aantal_testduels": 1069,
+ "gewichten": {
+  "zonder_odds": {
+   "elo": 0.7,
+   "goals": 0.3
+  },
+  "met_odds": {
+   "odds": 1.0,
+   "elo": 0.0,
+   "goals": 0.0
+  }
+ },
+ "keuze": {
+  "vaste gemiddelden": {
+   "log_loss": 1.0732659596109142,
+   "procent_goed": 43.028322440087145
+  },
+  "alleen odds": {
+   "log_loss": 0.9314682087410752,
+   "procent_goed": 56.10021786492375
+  },
+  "mix zonder odds": {
+   "log_loss": 0.9511729247614731,
+   "procent_goed": 54.35729847494554
+  },
+  "mix met odds (startwaarde 65/25/10)": {
+   "log_loss": 0.9363475808529722,
+   "procent_goed": 55.66448801742919
+  },
+  "mix met odds (gekozen)": {
+   "log_loss": 0.9314682087410752,
+   "procent_goed": 56.10021786492375
+  },
+  "alleen Elo": {
+   "log_loss": 0.9542675581680269,
+   "procent_goed": 54.57516339869281
+  },
+  "alleen doelpunten": {
+   "log_loss": 0.949621081782253,
+   "procent_goed": 54.03050108932462
+  },
+  "verschil_startmix_en_odds": {
+   "gemiddeld": 0.004879372111896966,
+   "laag": 0.0019290904397847516,
+   "hoog": 0.007829653784009181
+  }
+ },
+ "test": {
+  "vaste gemiddelden": {
+   "log_loss": 1.0770878957267722,
+   "procent_goed": 43.03086997193639
+  },
+  "alleen odds": {
+   "log_loss": 0.9516517495984432,
+   "procent_goed": 54.724041159962574
+  },
+  "mix zonder odds": {
+   "log_loss": 0.9615429061481273,
+   "procent_goed": 53.69504209541628
+  },
+  "mix met odds (startwaarde 65/25/10)": {
+   "log_loss": 0.9527459556780169,
+   "procent_goed": 53.8821328344247
+  },
+  "mix met odds (gekozen)": {
+   "log_loss": 0.9516517495984432,
+   "procent_goed": 54.724041159962574
+  },
+  "alleen Elo": {
+   "log_loss": 0.9617041940639455,
+   "procent_goed": 53.69504209541628
+  },
+  "alleen doelpunten": {
+   "log_loss": 0.9666223654758465,
+   "procent_goed": 53.69504209541628
+  },
+  "verschil_startmix_en_odds": {
+   "gemiddeld": 0.001094206079573771,
+   "laag": -0.0018540037508766863,
+   "hoog": 0.0040424159100242284
+  }
+ },
+ "eerste_980_testduels": {
+  "vaste gemiddelden": {
+   "log_loss": 1.075499871539191,
+   "procent_goed": 43.46938775510204
+  },
+  "alleen odds": {
+   "log_loss": 0.943751029323282,
+   "procent_goed": 55.306122448979586
+  },
+  "mix zonder odds": {
+   "log_loss": 0.9547215890678447,
+   "procent_goed": 54.59183673469388
+  },
+  "mix met odds (startwaarde 65/25/10)": {
+   "log_loss": 0.9452638420384508,
+   "procent_goed": 54.48979591836734
+  },
+  "mix met odds (gekozen)": {
+   "log_loss": 0.943751029323282,
+   "procent_goed": 55.306122448979586
+  },
+  "alleen Elo": {
+   "log_loss": 0.955055819824712,
+   "procent_goed": 54.48979591836734
+  },
+  "alleen doelpunten": {
+   "log_loss": 0.9593998702144617,
+   "procent_goed": 54.38775510204081
+  },
+  "verschil_startmix_en_odds": {
+   "gemiddeld": 0.001512812715168744,
+   "laag": -0.0015255483554083322,
+   "hoog": 0.00455117378574582
+  }
+ },
+ "per_seizoen": {
+  "2020/21": {
+   "vaste gemiddelden": {
+    "log_loss": 1.0896594340201884,
+    "procent_goed": 41.17647058823529
+   },
+   "alleen odds": {
+    "log_loss": 0.930685965345009,
+    "procent_goed": 56.86274509803921
+   },
+   "mix zonder odds": {
+    "log_loss": 0.9608057787523995,
+    "procent_goed": 53.92156862745098
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 0.9385514847926175,
+    "procent_goed": 56.5359477124183
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 0.930685965345009,
+    "procent_goed": 56.86274509803921
+   },
+   "alleen Elo": {
+    "log_loss": 0.9680200311777974,
+    "procent_goed": 53.59477124183007
+   },
+   "alleen doelpunten": {
+    "log_loss": 0.9492171645830081,
+    "procent_goed": 53.92156862745098
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": 0.00786551944760867,
+    "laag": 0.0020680150764783006,
+    "hoog": 0.01366302381873904
+   }
+  },
+  "2021/22": {
+   "vaste gemiddelden": {
+    "log_loss": 1.063539824519763,
+    "procent_goed": 43.13725490196079
+   },
+   "alleen odds": {
+    "log_loss": 0.934952958043619,
+    "procent_goed": 54.90196078431373
+   },
+   "mix zonder odds": {
+    "log_loss": 0.9620983256518553,
+    "procent_goed": 53.26797385620915
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 0.9427435908227131,
+    "procent_goed": 53.92156862745098
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 0.934952958043619,
+    "procent_goed": 54.90196078431373
+   },
+   "alleen Elo": {
+    "log_loss": 0.9641147596134879,
+    "procent_goed": 53.92156862745098
+   },
+   "alleen doelpunten": {
+    "log_loss": 0.9629910228385229,
+    "procent_goed": 52.614379084967325
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": 0.007790632779093954,
+    "laag": 0.003135243399305138,
+    "hoog": 0.012446022158882769
+   }
+  },
+  "2022/23": {
+   "vaste gemiddelden": {
+    "log_loss": 1.0665986202927906,
+    "procent_goed": 44.771241830065364
+   },
+   "alleen odds": {
+    "log_loss": 0.9287657028345976,
+    "procent_goed": 56.5359477124183
+   },
+   "mix zonder odds": {
+    "log_loss": 0.930614669880165,
+    "procent_goed": 55.88235294117647
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 0.927747666943586,
+    "procent_goed": 56.5359477124183
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 0.9287657028345976,
+    "procent_goed": 56.5359477124183
+   },
+   "alleen Elo": {
+    "log_loss": 0.930667883712795,
+    "procent_goed": 56.209150326797385
+   },
+   "alleen doelpunten": {
+    "log_loss": 0.936655057925228,
+    "procent_goed": 55.55555555555556
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": -0.0010180358910117221,
+    "laag": -0.005768599309729579,
+    "hoog": 0.0037325275277061342
+   }
+  },
+  "2023/24": {
+   "vaste gemiddelden": {
+    "log_loss": 1.0754236700482336,
+    "procent_goed": 43.13725490196079
+   },
+   "alleen odds": {
+    "log_loss": 0.904550948470525,
+    "procent_goed": 58.16993464052288
+   },
+   "mix zonder odds": {
+    "log_loss": 0.9148799976418767,
+    "procent_goed": 58.16993464052288
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 0.9064162164206092,
+    "procent_goed": 57.84313725490197
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 0.904550948470525,
+    "procent_goed": 58.16993464052288
+   },
+   "alleen Elo": {
+    "log_loss": 0.9132632773157973,
+    "procent_goed": 57.84313725490197
+   },
+   "alleen doelpunten": {
+    "log_loss": 0.9236182728217912,
+    "procent_goed": 57.84313725490197
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": 0.0018652679500843052,
+    "laag": -0.0028727209724547656,
+    "hoog": 0.0066032568726233755
+   }
+  },
+  "2024/25": {
+   "vaste gemiddelden": {
+    "log_loss": 1.0677537048618675,
+    "procent_goed": 45.42483660130719
+   },
+   "alleen odds": {
+    "log_loss": 0.9473488277685073,
+    "procent_goed": 53.59477124183007
+   },
+   "mix zonder odds": {
+    "log_loss": 0.9640575407198374,
+    "procent_goed": 54.57516339869281
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 0.9510282207391817,
+    "procent_goed": 53.92156862745098
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 0.9473488277685073,
+    "procent_goed": 53.59477124183007
+   },
+   "alleen Elo": {
+    "log_loss": 0.9657271897619717,
+    "procent_goed": 55.22875816993464
+   },
+   "alleen doelpunten": {
+    "log_loss": 0.966792678623693,
+    "procent_goed": 54.248366013071895
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": 0.0036793929706745118,
+    "laag": -0.001440943916658425,
+    "hoog": 0.008799729858007449
+   }
+  },
+  "2025/26": {
+   "vaste gemiddelden": {
+    "log_loss": 1.0737565091456411,
+    "procent_goed": 44.44444444444444
+   },
+   "alleen odds": {
+    "log_loss": 0.9753652722218087,
+    "procent_goed": 53.92156862745098
+   },
+   "mix zonder odds": {
+    "log_loss": 0.9792713755577518,
+    "procent_goed": 50.65359477124183
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 0.9737180617519724,
+    "procent_goed": 51.633986928104584
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 0.9753652722218087,
+    "procent_goed": 53.92156862745098
+   },
+   "alleen Elo": {
+    "log_loss": 0.9802094237851898,
+    "procent_goed": 50.0
+   },
+   "alleen doelpunten": {
+    "log_loss": 0.9821470421141774,
+    "procent_goed": 50.65359477124183
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": -0.0016472104698363142,
+    "laag": -0.00791262039790341,
+    "hoog": 0.004618199458230782
+   }
+  },
+  "2026/27": {
+   "vaste gemiddelden": {
+    "log_loss": 1.106127099409684,
+    "procent_goed": 35.099337748344375
+   },
+   "alleen odds": {
+    "log_loss": 1.0077656655080682,
+    "procent_goed": 51.65562913907284
+   },
+   "mix zonder odds": {
+    "log_loss": 1.0150823775694817,
+    "procent_goed": 49.00662251655629
+   },
+   "mix met odds (startwaarde 65/25/10)": {
+    "log_loss": 1.0076139202172214,
+    "procent_goed": 50.331125827814574
+   },
+   "mix met odds (gekozen)": {
+    "log_loss": 1.0077656655080682,
+    "procent_goed": 51.65562913907284
+   },
+   "alleen Elo": {
+    "log_loss": 1.0142160056310738,
+    "procent_goed": 49.668874172185426
+   },
+   "alleen doelpunten": {
+    "log_loss": 1.0219639911551233,
+    "procent_goed": 50.331125827814574
+   },
+   "verschil_startmix_en_odds": {
+    "gemiddeld": -0.00015174529084718193,
+    "laag": -0.008813891851005895,
+    "hoog": 0.008510401269311532
+   }
+  }
+ }
+}
