@@ -58,7 +58,7 @@ Elke soort widget onthoudt zijn eigen weergave. Vul je twee keer hetzelfde in, d
 
 ## De webapp
 
-Open https://rienk-raket.github.io/eredivisie-voorspeller/ in Safari of een andere browser. Je hoeft niets te installeren. Kies bovenin een club of **Alle clubs**; die keuze wordt onthouden.
+Open https://rienk-raket.github.io/eredivisie-voorspeller/ in Safari of een andere browser. Je hoeft niets te installeren. Kies bovenin een club of **Alle clubs**; die keuze wordt onthouden. De achtergrond krijgt de kleur van de club.
 
 | Weergave | Wat je ziet |
 |---|---|
@@ -66,6 +66,7 @@ Open https://rienk-raket.github.io/eredivisie-voorspeller/ in Safari of een ande
 | Stand | de volledige stand, met de plekken voor Europa, play-offs en degradatie |
 | Seizoen | kans op titel, Europa, nacompetitie en degradatie, verwachte plek en punten |
 | Trackrecord | echte voorspellingen, en apart daaronder de terugtest |
+| Weetjes | moeilijkste en makkelijkste tegenstander, onderlinge duels, records en reeksen sinds 1993/94 |
 | Model | hoe goed het model was op oude seizoenen |
 
 **Als app op je beginscherm:** tik in Safari op de deelknop en kies **Zet op beginscherm**.
@@ -99,14 +100,16 @@ Gekozen op 2020/21 t/m 2022/23 (918 duels), getest op 2023/24 t/m 20 december 20
 
 Het aantal Europese plekken kan veranderen. Pas dan `REGELS` in `motor/seizoen.py` aan, met het nieuwe jaar bij `geldig_voor`. Tot die tijd geeft de taak een waarschuwing.
 
+**Clubkleuren** staan in `motor/kleuren.py`. Pas je er een aan, dan krijgen de widget en de webapp hem bij de volgende dagelijkse taak.
+
 ## Bestanden
 
 | Map | Inhoud |
 |---|---|
 | `motor/` | rekenmodel, databronnen en dagelijkse taak |
 | `widget/` | het script voor Scriptable |
-| `docs/` | wat online komt: de webapp (`index.html`, `stijl.css`, `app.js`, `sw.js`), voorspellingen en testresultaten |
-| `data/` | archief met voorspellingen en de odds van vandaag |
+| `docs/` | wat online komt: de webapp (`index.html`, `stijl.css`, `app.js`, `sw.js`), voorspellingen, weetjes en testresultaten |
+| `data/` | archief met voorspellingen, de odds van vandaag en oude uitslagen (1993-2017) |
 | `tests/` | controles: `python -m pytest tests` en `node tests/test_widget.mjs` |
 
 Zelf de test op oude seizoenen draaien: `pip install -r requirements.txt` en daarna `python -m motor.terugtest`.

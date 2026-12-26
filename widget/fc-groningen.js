@@ -12,10 +12,9 @@ const CONFIG = {
 
 const WEERGAVEN = ["Voorspelling", "Stand", "Seizoen", "Trackrecord"]
 const WIT = new Color("#FFFFFF")
-const ZACHT = new Color("#C4D6CA")
-const GROEN = new Color("#4ADE80")
+const ZACHT = new Color("#D6DEDA")
 const VLAK = new Color("#FFFFFF", 0.09)
-const VLAK_CLUB = new Color("#4ADE80", 0.24)
+const GROEN = { boven: "#0B5D34", midden: "#052A18", accent: "#4ADE80" }   // als er geen clubkleur bekend is
 
 // Bij "Wijzig widget" kun je iets invullen bij Parameter:
 //   leeg            -> de club uit de instellingen hierboven
@@ -90,6 +89,7 @@ function maakKlein(d) {
   }
   return {
     bijgewerkt: d.bijgewerkt, mislukt: false, clubs,
+    kleuren: Object.fromEntries(d.clubs.map(c => [c.naam, c.kleuren])),
     duels: d.komende_duels.filter(w => w.aftrap && !w.uitgesteld),
     stand: d.stand, seizoen: d.seizoenskansen,
     echt: deel(d.trackrecord), terugtest: deel(d.terugtest),
@@ -112,6 +112,11 @@ if (data) {
 function kaal(naam) { return naam.toLowerCase().replace(/[^a-z0-9]/g, "") }
 
 // ---------- 3. Tekenen ----------
+// De kleuren van de gekozen club; ze staan in voorspellingen.json
+const kleur = (data && data.kleuren && data.kleuren[club]) || GROEN
+const ACCENT = new Color(kleur.accent)
+const VLAK_CLUB = new Color(kleur.accent, 0.24)
+
 const familie = config.widgetFamily || "large"
 const widget = familie === "large" || familie === "extraLarge" ? maakWidget() : maakMelding()
 widget.refreshAfterDate = new Date(Date.now() + CONFIG.verversUren * 3600000)
@@ -121,8 +126,8 @@ Script.complete()
 
 function basis() {
   const w = new ListWidget()
-  const verloop = new LinearGradient()   // donkergroen naar zwart
-  verloop.colors = [new Color("#0B5D34"), new Color("#052A18"), new Color("#000000")]
+  const verloop = new LinearGradient()   // van de clubkleur naar zwart
+  verloop.colors = [new Color(kleur.boven), new Color(kleur.midden), new Color("#000000")]
   verloop.locations = [0, 0.55, 1]
   w.backgroundGradient = verloop
   w.setPadding(16, 16, 14, 16)
@@ -146,7 +151,7 @@ function maakWidget() {
   tekst(kop, versheid(), 11, "medium", ZACHT)
   const regel = w.addStack()
   regel.centerAlignContent()
-  tekst(regel, club, WISSEL ? 15 : 12, "semibold", GROEN)
+  tekst(regel, club, WISSEL ? 15 : 12, "semibold", ACCENT)
   regel.addSpacer()
   if (WISSEL) stipjes(regel)             // onderin is de ruimte nodig voor de clubknoppen
   w.addSpacer()
@@ -177,7 +182,7 @@ function maakWidget() {
 
 // Stipjes met de plek, bijvoorbeeld: ○ ● ○ ○  2 van 4
 function stipjes(rij) {
-  tekst(rij, WEERGAVEN.map((_, i) => (i === nr ? "●" : "○")).join(" "), 12, "bold", GROEN)
+  tekst(rij, WEERGAVEN.map((_, i) => (i === nr ? "●" : "○")).join(" "), 12, "bold", ACCENT)
   rij.addSpacer(8)
   tekst(rij, `${nr + 1} van ${WEERGAVEN.length}`, 11, "medium", ZACHT)
 }
@@ -219,7 +224,7 @@ function toonVoorspelling(w) {
     if (i) kolommen.addSpacer()
     const k = kolommen.addStack()
     k.layoutVertically()
-    tekst(k, `${kans}%`, 26, "bold", i === 0 ? GROEN : WIT)
+    tekst(k, `${kans}%`, 26, "bold", i === 0 ? ACCENT : WIT)
     tekst(k, naam, 12, "medium", ZACHT)
   })
   w.addSpacer(8)
@@ -228,7 +233,7 @@ function toonVoorspelling(w) {
 
   const rij = w.addStack()
   const s = duel.top_scores[0]
-  tegel(rij, "Waarschijnlijkste score", s.score, `${kort(duel.thuis)} - ${kort(duel.uit)}, ${procent(s.kans)}`)
+  tegel(rij, "Waarschijnlijkste score", s.score, `${procent(s.kans)}, ${kort(duel.thuis)} - ${kort(duel.uit)}`)
   rij.addSpacer(10)
   tegel(rij, "Zekerheid", hoofdletter(duel.zekerheid), duel.met_odds ? "Op basis van odds" : "Nog zonder odds")
 }
@@ -253,7 +258,7 @@ function balk(delen) {
   t.size = new Size(breed, hoog)
   t.opaque = false
   t.respectScreenScale = false
-  const kleuren = [GROEN, new Color("#D1D5DB"), new Color("#6B7280")]
+  const kleuren = [ACCENT, new Color("#9AA3AF"), new Color("#4B5563")]
   let x = 0
   delen.forEach((d, i) => {
     const b = (breed - 2 * gat) * d / 100
@@ -311,7 +316,7 @@ function toonSeizoen(w) {
     return
   }
   tekst(w, "Kans op Europa", 13, "medium", ZACHT)
-  tekst(w, procent(s.europa), 44, "bold", GROEN)
+  tekst(w, procent(s.europa), 44, "bold", ACCENT)
   tekst(w, `Kans op plek 4 t/m 7 (play-offs): ${procent(s.playoffs_europa)}`, 12, "medium", ZACHT)
   w.addSpacer()
   const rij = w.addStack()
@@ -330,7 +335,7 @@ function toonTrackrecord(w) {
   const r = (echt ? data.echt : data.terugtest).per[club]
   const kop = w.addStack()
   kop.centerAlignContent()
-  tekst(kop, r.aantal ? `${r.procent_goed}%` : "-", 32, "bold", GROEN)
+  tekst(kop, r.aantal ? `${r.procent_goed}%` : "-", 32, "bold", ACCENT)
   kop.addSpacer(10)
   const uitleg = kop.addStack()
   uitleg.layoutVertically()
@@ -347,7 +352,7 @@ function toonTrackrecord(w) {
     tekst(links, `${kort(d.thuis)} ${d.uitslag} ${kort(d.uit)}`, 13, "semibold")
     tekst(links, `Voorspeld: ${tip(d)}`, 11, "regular", ZACHT)
     rij.addSpacer()
-    tekst(rij, d.goed ? "✓ Goed" : "✗ Fout", 12, "bold", d.goed ? GROEN : WIT)
+    tekst(rij, d.goed ? "✓ Goed" : "✗ Fout", 12, "bold", d.goed ? ACCENT : WIT)
   })
 }
 

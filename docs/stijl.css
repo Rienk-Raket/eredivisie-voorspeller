@@ -1,11 +1,16 @@
 /* Stijl van de webapp: dezelfde kleuren als de iPhone-widget.
+   app.js zet --boven, --midden en --accent op de kleuren van de gekozen club.
    Kleinste letter is 15px. Dat is iets meer dan 11 pt (14,7px). */
 :root {
   --wit: #ffffff;
-  --zacht: #c4d6ca;
-  --groen: #4ade80;
+  --zacht: #d6deda;
+  --boven: #0b5d34;
+  --midden: #052a18;
+  --accent: #4ade80;
+  --knop: color-mix(in srgb, var(--boven) 75%, #000);
+  --kolom: color-mix(in srgb, var(--boven) 55%, #000);
   --vlak: rgba(255, 255, 255, .09);
-  --vlak-club: rgba(74, 222, 128, .24);
+  --vlak-club: color-mix(in srgb, var(--accent) 24%, transparent);
   --lijn: rgba(255, 255, 255, .2);
 }
 * { box-sizing: border-box; margin: 0; }
@@ -20,15 +25,16 @@ body {
   font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: var(--wit);
 }
-body::before {                      /* verloop van donkergroen naar zwart */
+body::before {                      /* verloop van de clubkleur naar zwart */
   content: ""; position: fixed; inset: 0; z-index: -1;
-  background: linear-gradient(#0b5d34, #052a18 55%, #000);
+  background: linear-gradient(var(--boven), var(--midden) 55%, #000);
 }
 h1 { font-size: 22px; line-height: 1.2; }
 h2 { font-size: 22px; margin: 20px 0 4px; }
 h3 { font-size: 18px; }
 .zacht, small { color: var(--zacht); font-size: 15px; }
-.groen { color: var(--groen); }
+.groen { color: var(--accent); }
+.vlak .groen, .vlak.echt .label { color: color-mix(in srgb, var(--accent) 50%, #fff); }   /* lichter, want een vlak is ook lichter */
 a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible {
   outline: 3px solid var(--wit); outline-offset: 2px;
 }
@@ -41,21 +47,24 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 select {
   flex: 1; max-width: 360px; min-width: 0; min-height: 44px; padding: 0 12px;
   font: inherit; font-size: 17px; font-weight: 600;   /* onder 16px zoomt de iPhone in bij een tik */
-  color: var(--wit); background: #14492f; border: 1px solid var(--lijn); border-radius: 10px;
+  color: var(--wit); background: var(--knop); border: 1px solid var(--lijn); border-radius: 10px;
 }
 nav { display: flex; gap: 2px; overflow-x: auto; border-bottom: 1px solid var(--lijn); }
 nav a {
   flex: 1 0 auto; min-height: 44px; padding: 10px 6px; text-align: center;
   font-size: 15px; color: var(--zacht); text-decoration: none; border-bottom: 3px solid transparent;
 }
-nav a[aria-current] { color: var(--wit); font-weight: 700; border-color: var(--groen); }
+@media (max-width: 479px) {         /* op een telefoon passen zes knoppen in twee rijen */
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); }
+}
+nav a[aria-current] { color: var(--wit); font-weight: 700; border-color: var(--accent); }
 
 /* ---------- Blokken ---------- */
 .vlak { background: var(--vlak); border-radius: 12px; padding: 14px; margin-top: 12px; }
 .waarschuwing { border: 1px solid var(--wit); }
 button {
   min-height: 44px; padding: 8px 16px; margin-top: 12px; font: inherit; font-weight: 600; cursor: pointer;
-  color: var(--wit); background: #14492f; border: 1px solid var(--lijn); border-radius: 10px;
+  color: var(--wit); background: var(--knop); border: 1px solid var(--lijn); border-radius: 10px;
 }
 .logo { width: 24px; height: 24px; flex: none; object-fit: contain; }
 .letters {                          /* vervangt een logo dat niet laadt */
@@ -78,9 +87,9 @@ button {
 .kansen b { display: block; font-size: 26px; line-height: 1.1; }
 .balk { display: flex; gap: 3px; height: 12px; margin: 8px 0 12px; }
 .balk i { border-radius: 2px; min-width: 2px; }
-.balk i:nth-child(1) { background: var(--groen); }
-.balk i:nth-child(2) { background: #d1d5db; }
-.balk i:nth-child(3) { background: #7d8694; }
+.balk i:nth-child(1) { background: var(--accent); }
+.balk i:nth-child(2) { background: #9aa3af; }
+.balk i:nth-child(3) { background: #4b5563; }
 dl.feiten { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
 dl.feiten dt { color: var(--zacht); font-size: 15px; }
 dl.feiten dd { text-align: right; font-weight: 600; }
@@ -91,6 +100,10 @@ dl.feiten dd small { display: block; font-weight: 400; }
 .tegels .vlak { margin: 0; }
 .tegels b { display: block; font-size: 28px; line-height: 1.2; }
 
+.weetjes b { font-size: 22px; overflow-wrap: anywhere; }
+.vlak > .keuze { margin-top: 0; }
+@media (min-width: 480px) { .weetjes { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); } }
+
 /* ---------- Tabellen ---------- */
 .schuif { overflow-x: auto; margin-top: 12px; }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -99,12 +112,12 @@ thead th { font-size: 15px; color: var(--zacht); vertical-align: bottom; }
 .links { text-align: left; }
 tr.gekozen { background: var(--vlak-club); }
 tr.gekozen > * , td.punten { font-weight: 700; }
-th.zone { text-align: left; padding-top: 16px; font-size: 15px; font-weight: 600; color: var(--groen); }
+th.zone { text-align: left; padding-top: 16px; font-size: 15px; font-weight: 600; color: var(--accent); }
 .smal { display: block; color: var(--zacht); font-size: 15px; font-weight: 400; }
 .breed { display: none; }
 @media (max-width: 639px) {         /* clubnaam blijft staan als je de tabel opzij schuift */
-  .seizoentabel th.links { position: sticky; left: 0; background: #08361f; }
-  .seizoentabel tr.gekozen th.links { background: #165434; }
+  .seizoentabel th.links { position: sticky; left: 0; background: var(--kolom); }
+  .seizoentabel tr.gekozen th.links { background: color-mix(in srgb, var(--accent) 24%, var(--kolom)); }
 }
 @media (min-width: 640px) {         /* vanaf een tablet past de hele stand naast elkaar */
   .smal { display: none; }

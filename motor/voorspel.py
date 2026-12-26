@@ -13,7 +13,8 @@ from zoneinfo import ZoneInfo
 import numpy as np
 
 from . import archief as arch
-from . import bronnen, model, seizoen, terugtest
+from . import bronnen, model, seizoen, terugtest, weetjes
+from .kleuren import kleuren
 
 WORTEL = Path(__file__).resolve().parent.parent
 NL = ZoneInfo("Europe/Amsterdam")
@@ -110,18 +111,23 @@ def programma_zonder_sleutel(historie, vandaag):
     return {"seizoen": s, "duels": duels, "stand": [], "logos": {}}
 
 
+def met_verse_uitslagen(historie, prog):
+    """Voeg uitslagen van football-data.org toe die nog niet in de historie staan."""
+    s = prog["seizoen"]
+    bekend = {(w["seizoen"], w["thuis"], w["uit"]) for w in historie}
+    return historie + [
+        {"datum": d["aftrap"].astimezone(NL).date(), "seizoen": s, "thuis": d["thuis"], "uit": d["uit"],
+         "dg": d["dg"], "ug": d["ug"], "odds": [], "rust": d.get("rust")}
+        for d in prog["duels"] if d["dg"] is not None and (s, d["thuis"], d["uit"]) not in bekend]
+
+
 def bouw(historie, prog, odds, archief, nu, melding, modeltest):
     """Reken alles uit. Haalt zelf niets op, zodat dit deel goed te testen is."""
     s, vandaag = prog["seizoen"], nu.astimezone(NL).date()
     clubs = sorted({c for d in prog["duels"] for c in (d["thuis"], d["uit"])}
                    | {c for w in historie if w["seizoen"] == s for c in (w["thuis"], w["uit"])})
 
-    # Voeg verse uitslagen van football-data.org toe die nog niet in de historie staan
-    bekend = {(w["seizoen"], w["thuis"], w["uit"]) for w in historie}
-    vers = [{"datum": d["aftrap"].astimezone(NL).date(), "seizoen": s, "thuis": d["thuis"], "uit": d["uit"],
-             "dg": d["dg"], "ug": d["ug"], "odds": []}
-            for d in prog["duels"] if d["dg"] is not None and (s, d["thuis"], d["uit"]) not in bekend]
-    alles = historie + vers
+    alles = met_verse_uitslagen(historie, prog)
     gespeeld = {(w["thuis"], w["uit"]): w for w in alles if w["seizoen"] == s}
     motor = model.Motor(alles, vandaag + dt.timedelta(days=1), s, clubs)
 
@@ -178,7 +184,7 @@ def bouw(historie, prog, odds, archief, nu, melding, modeltest):
     return {
         "versie": 1, "bijgewerkt": nu.isoformat(timespec="seconds"), "seizoen": bronnen.seizoen_tekst(s),
         "bronnen": [{"naam": n, "status": t} for n, t in melding.items()],
-        "clubs": [{"naam": c, "elo": round(motor.elo.rating[c]), "logo": prog["logos"].get(c)} for c in clubs],
+        "clubs": [{"naam": c, "elo": round(motor.elo.rating[c]), "logo": prog["logos"].get(c), "kleuren": kleuren(c)} for c in clubs],
         "komende_duels": [{k: v for k, v in d.items() if k not in ("dg", "ug", "status")} for d in komend],
         "stand": stand, "seizoenskansen": kansen,
         "regels": {**seizoen.REGELS, "gecontroleerd_voor_dit_seizoen": s == seizoen.REGELS["geldig_voor"],
@@ -238,6 +244,9 @@ def main():
         print("::warning::Nieuw seizoen: controleer REGELS in motor/seizoen.py (Europese plekken en degradatie)")
     schrijf_json(pad_archief, archief)
     schrijf_json(WORTEL / "docs" / "voorspellingen.json", uit, compact=True)
+    feiten = weetjes.maak(weetjes.lees_oud() + met_verse_uitslagen(historie, prog), [c["naam"] for c in uit["clubs"]],
+                          prog["seizoen"], uit["bijgewerkt"])
+    schrijf_json(WORTEL / "docs" / "weetjes.json", feiten, compact=True)
     print(f"Klaar: {len(uit['komende_duels'])} komende duels, {len(archief)} voorspellingen in het archief")
 
 

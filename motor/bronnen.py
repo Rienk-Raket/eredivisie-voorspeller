@@ -86,6 +86,7 @@ def lees_csv(tekst, seizoen):
             "thuis": club(r["HomeTeam"], "football-data.co.uk"),
             "uit": club(r["AwayTeam"], "football-data.co.uk"),
             "dg": int(r["FTHG"]), "ug": int(r["FTAG"]), "odds": odds,
+            "rust": (int(r["HTHG"]), int(r["HTAG"])) if r.get("HTHG") and r.get("HTAG") else None,
         })
     return duels
 
@@ -131,7 +132,9 @@ def lees_programma(wedstrijden, standen):
             continue                          # play-offs horen niet bij de competitie
         t, u = (club(m[k]["name"], "football-data.org") for k in ("homeTeam", "awayTeam"))
         eind = m["score"]["fullTime"] if m["status"] in ("FINISHED", "AWARDED") else {}
+        rust = m["score"].get("halfTime") or {}
         duels.append({
+            "rust": (rust["home"], rust["away"]) if eind and None not in (rust.get("home"), rust.get("away")) else None,
             "thuis": t, "uit": u, "aftrap": _tijd(m["utcDate"]), "status": m["status"],
             "ronde": m.get("matchday"), "dg": eind.get("home"), "ug": eind.get("away"),
         })

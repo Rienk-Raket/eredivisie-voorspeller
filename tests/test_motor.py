@@ -7,8 +7,10 @@ import json
 import numpy as np
 import pytest
 
-from motor import archief, bronnen, model, seizoen, voorspel
+from motor import archief, bronnen, model, seizoen, voorspel, weetjes
+from motor.clubs import CLUBS as ALLE_CLUBS
 from motor.clubs import OnbekendeClub, club
+from motor.kleuren import KLEUREN, kleuren
 
 NU = dt.datetime(2026, 12, 26, 6, tzinfo=dt.timezone.utc)
 CLUBS = ["PSV", "Ajax", "Heerenveen", "FC Twente", "AZ", "Feyenoord", "Fortuna Sittard", "NEC", "FC Groningen",
@@ -201,3 +203,66 @@ def test_nieuw_seizoen_zonder_uitslagen():
 def test_procenten_en_zekerheid():
     assert sum(voorspel.procenten([1 / 3, 1 / 3, 1 / 3])) == 100
     assert [voorspel.zekerheid([x, 0]) for x in (.449, .45, .649, .65)] == ["laag", "midden", "midden", "hoog"]
+
+
+def test_kleuren_zijn_leesbaar():
+    """Alle tekst haalt een contrast van minstens 4,5 (de WCAG-norm voor gewone tekst)."""
+    def licht(hexkleur):
+        c = [int(hexkleur[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        c = [x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+    def meng(voor, achter, deel):
+        return "#" + "".join(f"{round(int(voor[i:i+2], 16) * deel + int(achter[i:i+2], 16) * (1 - deel)):02X}"
+                             for i in (1, 3, 5))
+    assert set(KLEUREN) <= set(ALLE_CLUBS)
+    for c in KLEUREN:
+        k = kleuren(c)
+        vlak = meng("#FFFFFF", k["boven"], 0.09)              # tegels zijn iets lichter
+        paren = [("#FFFFFF", vlak), ("#D6DEDA", vlak), (k["accent"], k["boven"]),
+                 (meng(k["accent"], "#FFFFFF", 0.5), vlak)]   # op een tegel is het accent lichter
+        for tekst, achter in paren:
+            contrast = (licht(tekst) + 0.05) / (licht(achter) + 0.05)
+            assert contrast >= 4.5, f"{c}: {tekst} op {achter} = {contrast:.2f}"
+
+
+def test_oude_uitslagen_zijn_compleet():
+    oud = weetjes.lees_oud()
+    assert len(oud) == 24 * 306 and {w["seizoen"] for w in oud} == set(range(1993, 2017))
+    assert {w["thuis"] for w in oud} <= set(ALLE_CLUBS)
+    assert [w for w in oud if (w["dg"], w["ug"]) == (10, 0) and w["uit"] == "Feyenoord"][0]["thuis"] == "PSV"
+
+
+def test_weetjes_kloppen_met_een_handmatig_voorbeeld():
+    def w(dag, t, u, dg, ug, s=2025, rust=None):
+        return {"datum": dt.date(2025, 9, dag), "seizoen": s, "thuis": t, "uit": u, "dg": dg, "ug": ug, "rust": rust}
+    duels = [w(1, "A", "B", 1, 0), w(2, "B", "A", 2, 3, rust=(2, 0)), w(3, "A", "B", 0, 4), w(4, "A", "C", 2, 2),
+             w(5, "C", "A", 5, 0), w(6, "C", "A", 1, 1), w(7, "B", "A", 0, 2)]
+    f = weetjes.maak(duels, ["A", "B", "C"], 2025, "nu")
+    a = f["clubs"]["A"]
+    assert (a["winst"], a["gelijk"], a["verlies"], a["voor"], a["tegen"]) == (3, 2, 2, 9, 14)
+    assert [t["club"] for t in a["tegenstanders"]] == ["C", "B"]           # moeilijkste eerst
+    b = a["tegenstanders"][1]
+    assert (b["winst"], b["verlies"], b["voor"], b["tegen"], b["punten_per_duel"]) == (3, 1, 6, 6, 2.25)
+    assert b["laatste"][0]["duel"] == "B 0-2 A" and b["laatste"][0]["soort"] == "W"
+    wat = {x["titel"]: x for x in a["weetjes"]}
+    assert wat["Moeilijkste tegenstander"]["waarde"] == "C" and wat["Makkelijkste tegenstander"]["waarde"] == "B"
+    assert wat["Grootste zege"]["tekst"].startswith("B 0-2 A") and wat["Grootste nederlaag"]["waarde"] == "5-0"
+    assert wat["Langste winstreeks"]["waarde"] == "2 duels" and wat["Comebacks"]["waarde"] == "1 keer"
+    assert wat["Nu"]["waarde"] == "2 duels ongeslagen"
+
+
+def test_reeks_breekt_af_na_degradatie():
+    rij = [{"soort": "W", "w": {"seizoen": s}} for s in (2020, 2020, 2022, 2022, 2022)]
+    assert len(weetjes.langste_reeks(rij, "W")) == 3
+
+
+def test_weetjes_van_echte_data_zijn_onderling_gelijk():
+    f = weetjes.maak(weetjes.lees_oud(), CLUBS, 2026, "nu")
+    json.dumps(f, allow_nan=False)
+    for c, x in f["clubs"].items():
+        assert sum(t["duels"] for t in x["tegenstanders"]) == x["duels"]
+        for t in x["tegenstanders"]:
+            if t["club"] in f["clubs"]:              # winst van de een is verlies van de ander
+                terug = next(o for o in f["clubs"][t["club"]]["tegenstanders"] if o["club"] == c)
+                assert (t["winst"], t["gelijk"], t["voor"]) == (terug["verlies"], terug["gelijk"], terug["tegen"])

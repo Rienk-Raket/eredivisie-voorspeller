@@ -173,6 +173,8 @@ await test("elke club: alle weergaven kloppen", async () => {
     const g = { "/d/fcg-weergave-wissel.json": JSON.stringify({ nr, club: c.naam }) }
     const r = await draai(g, { param: "wissel" })
     assert.ok(r.tekst.includes(`| ${c.naam} |`), `${c.naam} ${nr}`)
+    assert.equal(r.widget.backgroundGradient.colors[0].h, c.kleuren.boven)
+    if (nr === 0 && ["Ajax", "Heerenveen", "Cambuur", "Go Ahead Eagles", "Telstar", "Excelsior"].includes(c.naam)) beelden.push([c.naam, r.widget])
   }
 })
 await test("wisselen van club: heen, terug, rond en met behoud van weergave", async () => {
@@ -207,6 +209,11 @@ await test("vaste club via parameter, en een onbekende naam", async () => {
   beelden.push(["Onbekend", r.widget])
   assert.match(r.tekst, /Club niet gevonden/)
 })
+await test("bestand zonder kleuren: dan groen", async () => {
+  const d = structuredClone(metDuel); d.clubs.forEach(c => { delete c.kleuren })
+  const r = await draai({ "/d/fcg-weergave-wissel.json": '{"nr":1,"club":"Ajax"}' }, { antwoord: d, param: "wissel" })
+  assert.equal(r.widget.backgroundGradient.colors[0].h, "#0B5D34")
+})
 await test("gekozen club is gedegradeerd", async () => {
   await draai({ "/d/fcg-weergave-wissel.json": '{"nr":0,"club":"Vitesse"}' }, { ...gewoon, param: "wissel" })
 })
@@ -220,7 +227,7 @@ if (process.argv[2]) {
     if (k.soort === "knop") return `<b style="font:600 14px system-ui;color:#4ade80;background:#ffffff22;padding:7px 14px;border-radius:16px;flex:none">${k.titel}</b>`
     if (k.soort === "beeld") return `<svg viewBox="0 0 ${k.b.size.w} ${k.b.size.h}" style="flex:none;width:100%">${k.b.r.map(([r, c]) => `<rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="${c.h}"/>`).join("")}</svg>`
     const w = k.soort === "widget", vult = k.richting === "h" ? k.kinderen.some(x => x.soort === "ruimte" && x.n === null || x.soort === "stack") : true
-    return `<div style="display:flex;min-width:0;box-sizing:border-box;flex-direction:${k.richting === "v" ? "column" : "row"};${k.midden ? "align-items:center;" : ""}${k.rand ? `padding:${k.rand.map(x => x + "px").join(" ")};` : ""}${k.cornerRadius ? `border-radius:${k.cornerRadius}px;` : ""}${k.backgroundColor ? `background:${kleur(k.backgroundColor)};flex:1;` : ""}${k.size ? `width:${k.size.w}px;flex:none;` : ""}${w ? `width:338px;height:354px;border-radius:22px;overflow:hidden;background:linear-gradient(#0B5D34,#052A18 55%,#000);` : ""}">${k.kinderen.map(html).join("")}</div>`
+    return `<div style="display:flex;min-width:0;box-sizing:border-box;flex-direction:${k.richting === "v" ? "column" : "row"};${k.midden ? "align-items:center;" : ""}${k.rand ? `padding:${k.rand.map(x => x + "px").join(" ")};` : ""}${k.cornerRadius ? `border-radius:${k.cornerRadius}px;` : ""}${k.backgroundColor ? `background:${kleur(k.backgroundColor)};flex:1;` : ""}${k.size ? `width:${k.size.w}px;flex:none;` : ""}${w ? `width:338px;height:354px;border-radius:22px;overflow:hidden;background:linear-gradient(${k.backgroundGradient.colors[0].h},${k.backgroundGradient.colors[1].h} 55%,#000);` : ""}">${k.kinderen.map(html).join("")}</div>`
   }
   fs.writeFileSync(process.argv[2], `<!doctype html><meta charset=utf-8><body style="margin:12px;background:#889;display:grid;grid-template-columns:repeat(3,338px);gap:14px">${beelden.map(b => html(b[1])).join("")}`)
 }

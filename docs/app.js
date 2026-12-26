@@ -3,10 +3,12 @@
 
 // ===== INSTELLINGEN =====
 const BESTAND = "voorspellingen.json"
+const WEETJES = "weetjes.json"  // los bestand, zodat de widget niet meer hoeft te downloaden
 const STANDAARD_CLUB = "FC Groningen"
 const ALLE = "alle"            // de keuze "Alle clubs"
+const GROEN = { boven: "#0B5D34", midden: "#052A18", accent: "#4ADE80" }   // voor "Alle clubs"
 const OUD_NA_UREN = 36         // daarna staat er "oud" bij, net als in de widget
-const WEERGAVEN = { duels: toonDuels, stand: toonStand, seizoen: toonSeizoen, trackrecord: toonTrackrecord, model: toonModel }
+const WEERGAVEN = { duels: toonDuels, stand: toonStand, seizoen: toonSeizoen, trackrecord: toonTrackrecord, weetjes: toonWeetjes, model: toonModel }
 // ========================
 
 const vind = id => document.getElementById(id)
@@ -24,6 +26,8 @@ function bewaar(naam, inhoud) {
 let data = lees("data")
 if (!isGoed(data)) data = null
 let club = lees("club") || STANDAARD_CLUB
+let weetjes = lees("weetjes")
+let tegenstander = null         // gekozen club bij "Onderling" in het tabblad Weetjes
 let mislukt = false
 let bezig = false
 let laatstGeprobeerd = 0
@@ -50,6 +54,17 @@ async function laad() {
   } catch (fout) {
     console.warn("Laden mislukt:", fout)
     mislukt = true             // de oude data blijft gewoon staan
+  }
+  // De weetjes zijn extra: lukt dit niet, dan werkt de rest gewoon door
+  try {
+    const antwoord = await fetch(WEETJES, { cache: "no-cache", signal: AbortSignal.timeout(10000) })
+    if (!antwoord.ok) throw new Error("status " + antwoord.status)
+    const nieuw = await antwoord.json()
+    if (!nieuw.clubs || !nieuw.eredivisie) throw new Error("onbekende inhoud")
+    weetjes = nieuw
+    bewaar("weetjes", weetjes)
+  } catch (fout) {
+    console.warn("Weetjes laden mislukt:", fout)
   }
   bezig = false
   teken()
@@ -90,8 +105,15 @@ function tekenKop() {
   if (club !== ALLE && !namen.includes(club)) club = namen.includes(STANDAARD_CLUB) ? STANDAARD_CLUB : ALLE
   vind("club").replaceChildren(maak("option", { value: ALLE }, "Alle clubs"), ...namen.map(n => maak("option", { value: n }, n)))
   vind("club").value = club
+  kleur((data.clubs.find(c => c.naam === club) || {}).kleuren || GROEN)
   vind("keuze-logo").replaceChildren(...(club === ALLE ? [] : [logo(club)]))
   vind("bronnen").textContent = `Seizoen ${data.seizoen}. Bronnen: ${(data.bronnen || []).map(b => `${b.naam} (${b.status})`).join(", ")}.`
+}
+
+// Geef de pagina de kleuren van de gekozen club; stijl.css gebruikt deze drie waarden
+function kleur(k) {
+  for (const naam of ["boven", "midden", "accent"]) document.documentElement.style.setProperty("--" + naam, k[naam])
+  document.querySelector("meta[name=theme-color]").content = k.boven
 }
 
 const vanClub = d => club === ALLE || d.thuis === club || d.uit === club
@@ -272,7 +294,97 @@ function tip(d) {
   return p.thuis >= p.uit ? `winst ${kort(d.thuis)} (${p.thuis}%)` : `winst ${kort(d.uit)} (${p.uit}%)`
 }
 
-// ---------- Weergave 5: modeltest ----------
+// ---------- Weergave 5: weetjes ----------
+function toonWeetjes() {
+  if (!weetjes) {
+    return [maak("h2", {}, "Weetjes"), leeg(bezig ? "Weetjes laden…" : "Geen weetjes beschikbaar", "Ze verschijnen zodra het bestand is geladen.")]
+  }
+  const uitleg = maak("p", { class: "vlak zacht" }, weetjes.uitleg)
+  const c = weetjes.clubs[club]
+  if (!c) {
+    const e = weetjes.eredivisie
+    return [maak("h2", {}, "Weetjes over de Eredivisie"),
+      maak("p", { class: "zacht" }, `Uit ${weetjes.aantal_duels.toLocaleString("nl-NL")} duels sinds ${weetjes.vanaf}. Kies bovenin een club voor clubweetjes en onderlinge duels.`),
+      weetjesTegels(e.weetjes),
+      maak("h2", {}, "Grootste uitslagen"), duelLijst(e.grootste_zeges),
+      maak("h2", {}, "Duels met de meeste goals"), duelLijst(e.meeste_goals), uitleg]
+  }
+
+  const nu = c.tegenstanders.filter(t => weetjes.clubs[t.club])
+  const vroeger = c.tegenstanders.filter(t => !weetjes.clubs[t.club])
+  return [maak("h2", {}, `Weetjes over ${club}`),
+    maak("p", { class: "zacht" }, `Uit ${c.duels} duels in ${c.seizoenen} seizoenen: ${c.winst} gewonnen, ${c.gelijk} gelijk, ${c.verlies} verloren. Doelpunten: ${c.voor} voor en ${c.tegen} tegen.`),
+    weetjesTegels(c.weetjes),
+    maak("h2", {}, "Onderling"), onderling(c.tegenstanders, nu, vroeger),
+    maak("h2", {}, "Van moeilijk naar makkelijk"),
+    maak("p", { class: "zacht" }, `Bovenaan staat de club waartegen ${club} de minste punten per duel haalt. Bij weinig duels zegt dat niet veel.`),
+    tegenTabel(nu),
+    vroeger.length ? maak("details", { class: "vlak" },
+      maak("summary", {}, "Clubs die nu niet in de Eredivisie spelen"), tegenTabel(vroeger)) : null,
+    uitleg]
+}
+
+function weetjesTegels(rij) {
+  return maak("div", { class: "tegels weetjes" }, ...rij.map(w => tegel(w.titel, w.waarde, w.tekst)))
+}
+
+function duelLijst(duels) {
+  return maak("ol", { class: "uitslagen" }, ...duels.map(d => maak("li", {},
+    maak("span", {}, d.duel), maak("small", {}, datum(d.datum, false, true)))))
+}
+
+// Kies een tegenstander en zie alle onderlinge duels op een rij
+function onderling(alle, nu, vroeger) {
+  if (!alle.length) return leeg("Nog geen duels", "Deze club heeft nog niet gespeeld.")
+  if (!alle.some(t => t.club === tegenstander)) {
+    // Begin met de eerstvolgende tegenstander, want die is nu het interessantst
+    const duel = data.komende_duels.find(d => vanClub(d) && new Date(d.aftrap) > new Date())
+    const volgende = duel && (duel.thuis === club ? duel.uit : duel.thuis)
+    tegenstander = (alle.find(t => t.club === volgende) || alle[0]).club
+  }
+  const opNaam = rij => rij.map(t => t.club).sort((a, b) => a.localeCompare(b, "nl")).map(n => maak("option", { value: n }, n))
+  const keuze = maak("select", { id: "tegenstander" },
+    maak("optgroup", { label: "Nu in de Eredivisie" }, ...opNaam(nu)),
+    vroeger.length ? maak("optgroup", { label: "Eerder in de Eredivisie" }, ...opNaam(vroeger)) : null)
+  keuze.value = tegenstander
+  const vak = maak("div", { "aria-live": "polite" })
+  const vul = () => vak.replaceChildren(...onderlingVak(alle.find(t => t.club === tegenstander)))
+  keuze.addEventListener("change", () => { tegenstander = keuze.value; vul() })
+  vul()
+  return maak("div", { class: "vlak" },
+    maak("div", { class: "keuze" }, maak("label", { for: "tegenstander" }, "Tegen"), keuze), vak)
+}
+
+function onderlingVak(t) {
+  const soort = { W: "✓ Winst", G: "= Gelijk", V: "✗ Verlies" }
+  return [
+    maak("div", { class: "kansen" },
+      maak("div", {}, maak("b", {}, t.winst), maak("small", {}, `${kort(club)} won`)),
+      maak("div", {}, maak("b", {}, t.gelijk), maak("small", {}, "Gelijk")),
+      maak("div", {}, maak("b", {}, t.verlies), maak("small", {}, `${kort(t.club)} won`))),
+    balk({ thuis: t.winst, gelijk: t.gelijk, uit: t.verlies }),
+    maak("dl", { class: "feiten" },
+      maak("dt", {}, "Duels"), maak("dd", {}, t.duels),
+      maak("dt", {}, "Doelpunten"), maak("dd", {}, `${t.voor} – ${t.tegen}`),
+      maak("dt", {}, "Punten per duel"), maak("dd", {}, getal(t.punten_per_duel, 2)),
+      maak("dt", {}, "Grootste zege"), maak("dd", {}, t.grootste_zege || "Nog nooit gewonnen"),
+      maak("dt", {}, "Grootste nederlaag"), maak("dd", {}, t.grootste_nederlaag || "Nog nooit verloren")),
+    maak("h3", {}, t.laatste.length === 1 ? "Laatste duel" : `Laatste ${t.laatste.length} duels`),
+    maak("ul", { class: "uitslagen" }, ...t.laatste.map(d => maak("li", {},
+      maak("div", {}, d.duel, maak("small", { style: "display:block" }, datum(d.datum, false, true))),
+      maak("b", { class: d.soort === "W" ? "groen" : "" }, soort[d.soort]))))]
+}
+
+function tegenTabel(rij) {
+  const kop = [["Club", "Club", "links"], ["Dls", "Duels"], ["W", "Winst"], ["G", "Gelijk"], ["V", "Verlies"], ["P/D", "Punten per duel"]]
+  return maak("table", { class: "tegentabel" },
+    maak("thead", {}, maak("tr", {}, ...kop.map(([t, lang, c]) => maak("th", { class: c || "", scope: "col", "aria-label": lang }, t)))),
+    maak("tbody", {}, ...rij.map(t => maak("tr", {}, maak("th", { class: "links", scope: "row" }, clubNaam(t.club)),
+      ...[t.duels, t.winst, t.gelijk, t.verlies].map(x => maak("td", {}, x)),
+      maak("td", { class: "punten" }, getal(t.punten_per_duel, 2))))))
+}
+
+// ---------- Weergave 6: modeltest ----------
 function toonModel() {
   const m = data.modeltest
   const titel = maak("h2", {}, "Hoe goed is het model?")
@@ -392,6 +504,7 @@ function datum(iso, metTijd, metJaar) {
 // ---------- 4. Starten ----------
 vind("club").addEventListener("change", e => {
   club = e.target.value
+  tegenstander = null
   bewaar("club", club)
   teken()
 })
