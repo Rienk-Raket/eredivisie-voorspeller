@@ -44,6 +44,16 @@ Een rood kruis? Klik erop en lees de laatste regels. Bij "Onbekende clubnaam" ze
 7. Houd de widget ingedrukt, tik op **Wijzig widget** en stel in:
    - **Script**: `FC Groningen`
    - **When Interacting**: `Run Script` (anders werkt de knop niet)
+   - **Parameter**: laat leeg voor FC Groningen
+
+**Andere clubs bekijken?** Voeg nog een grote Scriptable-widget toe met hetzelfde script en vul bij **Parameter** in:
+
+| Parameter | Wat je krijgt |
+|---|---|
+| `wissel` | knoppen **‹ Club** en **Club ›** om door alle 18 clubs te bladeren (op alfabet) |
+| een clubnaam, zoals `Ajax` | een widget die altijd die club toont |
+
+Elke soort widget onthoudt zijn eigen weergave. Vul je twee keer hetzelfde in, dan bladeren die twee samen.
 
 ## Wat betekent wat?
 

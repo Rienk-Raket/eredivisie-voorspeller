@@ -25,7 +25,7 @@ const metKnop = V => class extends V {
   addButton(titel, o) { assert.ok(o.id); this.erbij({ soort: "knop", titel, id: o.id }) }
 }
 
-async function draai(geheugen, { actie = null, antwoord = json, status = 200, knoppen = true, familie = "large", nu = "2026-12-26T12:00:00Z" } = {}) {
+async function draai(geheugen, { actie = null, antwoord = json, status = 200, knoppen = true, familie = "large", param = null, nu = "2026-12-26T12:00:00Z" } = {}) {
   const log = []
   let widget
   const V = knoppen ? metKnop(Vak) : Vak
@@ -61,7 +61,7 @@ async function draai(geheugen, { actie = null, antwoord = json, status = 200, kn
     } },
     ListWidget: class extends V { constructor() { super("widget"); log.push("teken") } },
     Script: { setWidget: w => { widget = w }, complete: () => log.push("klaar") },
-    args: { widgetAction: actie && { id: actie } }, config: { runsInWidget: true, widgetFamily: familie }, Date: NepDate,
+    args: { widgetAction: actie && { id: actie }, widgetParameter: param }, config: { runsInWidget: true, widgetFamily: familie }, Date: NepDate,
   }
   await new Async(...Object.keys(omgeving), code)(...Object.values(omgeving))
   assert.ok(widget && log.at(-1) === "klaar")
@@ -166,6 +166,49 @@ await test("trackrecord: terugtest heet terugtest, echte voorspellingen gaan voo
 await test("oude Scriptable zonder knop en klein formaat", async () => {
   assert.match((await draai({}, { ...gewoon, knoppen: false })).tekst, /Werk Scriptable bij/)
   assert.match((await draai({}, { ...gewoon, familie: "small" })).tekst, /grote formaat/)
+})
+
+await test("elke club: alle weergaven kloppen", async () => {
+  for (const c of json.clubs) for (const nr of [0, 1, 2, 3]) {
+    const g = { "/d/fcg-weergave-wissel.json": JSON.stringify({ nr, club: c.naam }) }
+    const r = await draai(g, { param: "wissel" })
+    assert.ok(r.tekst.includes(`| ${c.naam} |`), `${c.naam} ${nr}`)
+  }
+})
+await test("wisselen van club: heen, terug, rond en met behoud van weergave", async () => {
+  const g = {}, n = json.clubs.map(c => c.naam), i = n.indexOf(CLUB)
+  const eerste = await draai(g, { ...gewoon, param: "wissel" })
+  assert.deepEqual(eerste.knoppen.map(k => k.titel), ["‹ Club", "Club ›", "Volgende"])
+  const tik = (nr, param = "wissel") => draai(g, { antwoord: null, actie: eerste.knoppen[nr].id, param })
+  const r = await tik(2)
+  assert.ok(r.tekst.startsWith("Stand")); assert.ok(!r.log.includes("netwerk"))
+  const v = await tik(1, null)           // ook goed als iOS de parameter bij een tik niet meegeeft
+  assert.ok(v.tekst.startsWith("Stand") && v.tekst.includes(`▸ ${n[i + 1]}`), v.tekst)
+  assert.ok(v.log.indexOf("bewaar /d/fcg-weergave-wissel.json") < v.log.indexOf("teken"))
+  assert.ok((await tik(0)).tekst.includes(`▸ ${CLUB}`))
+  for (let k = 0; k < n.length; k++) await tik(1)
+  const rond = await draai(g, { ...gewoon, param: "wissel" })
+  assert.ok(rond.tekst.includes(`▸ ${CLUB}`))
+  beelden.push(["Wissel stand", rond.widget], ["Wissel", (await draai({ "/d/fcg-weergave-wissel.json": '{"nr":2,"club":"Go Ahead Eagles"}' }, { ...gewoon, param: "wissel" })).widget])
+})
+await test("wisselwidget verandert de gewone Groningen-widget niet", async () => {
+  const g = {}
+  await draai(g, gewoon)
+  await draai(g, { ...gewoon, param: "wissel" })
+  await draai(g, { actie: "wissel|club-verder" }); await draai(g, { actie: "wissel|volgende" })
+  const r = await draai(g, gewoon)
+  assert.ok(r.tekst.startsWith("Voorspelling") && r.tekst.includes(`| ${CLUB} |`)); assert.equal(r.knoppen.length, 1)
+})
+await test("vaste club via parameter, en een onbekende naam", async () => {
+  const g = { "/d/fcg-weergave-ajax.json": '{"nr":1}' }
+  assert.match((await draai(g, { ...gewoon, param: " ajax " })).tekst, /▸ Ajax/)
+  assert.match((await draai({}, { ...gewoon, param: "groningen" })).tekst, /\| FC Groningen \|/)
+  const r = await draai({}, { ...gewoon, param: "Barcelona" })
+  beelden.push(["Onbekend", r.widget])
+  assert.match(r.tekst, /Club niet gevonden/)
+})
+await test("gekozen club is gedegradeerd", async () => {
+  await draai({ "/d/fcg-weergave-wissel.json": '{"nr":0,"club":"Vitesse"}' }, { ...gewoon, param: "wissel" })
 })
 
 // Schets van de indeling in een browser (niet hetzelfde als een echte iPhone)
