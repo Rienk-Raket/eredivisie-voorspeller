@@ -4,31 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0B5D34">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="description" content="Kansen voor alle duels en clubs in de Eredivisie, elke dag bijgewerkt.">
   <title>Eredivisie-voorspeller</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
   <link rel="stylesheet" href="stijl.css">
 </head>
 <body>
+  <div class="lucht" aria-hidden="true"><i></i><i></i><i></i></div>
+
   <header>
     <div class="kop">
       <h1>Eredivisie-voorspeller</h1>
       <p id="versheid" role="status">Laden…</p>
     </div>
-    <div class="keuze">
-      <span id="keuze-logo"></span>
-      <label for="club">Club</label>
-      <select id="club"></select>
-    </div>
-    <nav id="menu" aria-label="Weergaven">
-      <a href="#duels">Duels</a>
-      <a href="#stand">Stand</a>
-      <a href="#seizoen">Seizoen</a>
-      <a href="#trackrecord">Trackrecord</a>
-      <a href="#weetjes">Weetjes</a>
-      <a href="#model">Model</a>
-    </nav>
   </header>
+  <div class="balkboven">
+    <button id="club" class="clubknop glas druk" type="button" aria-haspopup="dialog">
+      <span id="keuze-logo"></span><span id="keuze-naam">Kies een club</span><span class="pijl" aria-hidden="true"></span>
+    </button>
+  </div>
 
   <!-- app.js vult deze twee blokken -->
   <div id="melding"></div>
@@ -39,7 +34,25 @@
     <p>Dit is een hobbyproject en geen gokadvies.</p>
   </footer>
 
-  <noscript><p class="vlak">Zet JavaScript aan om de voorspellingen te zien.</p></noscript>
+  <nav id="menu" class="glas" aria-label="Weergaven"></nav>
+
+  <!-- Clubkiezer: schuift van onderen in beeld en is weg te vegen -->
+  <dialog id="kiezer" aria-labelledby="kiezer-titel">
+    <div class="vel">
+      <div class="greep">
+        <h2 id="kiezer-titel">Kies een club</h2>
+        <button id="kiezer-dicht" class="rond druk" type="button" aria-label="Sluiten">✕</button>
+      </div>
+      <input id="zoek" type="search" placeholder="Zoek een club" aria-label="Zoek een club" autocomplete="off">
+      <div id="clublijst"></div>
+    </div>
+  </dialog>
+
+  <!-- Hier vervagen kaarten die net zijn verdwenen -->
+  <div id="geesten" aria-hidden="true"></div>
+
+  <noscript><p>Zet JavaScript aan om de voorspellingen te zien.</p></noscript>
+  <script src="veer.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

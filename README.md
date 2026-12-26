@@ -69,6 +69,13 @@ Open https://rienk-raket.github.io/eredivisie-voorspeller/ in Safari of een ande
 | Weetjes | moeilijkste en makkelijkste tegenstander, onderlinge duels, records en reeksen sinds 1993/94 |
 | Model | hoe goed het model was op oude seizoenen |
 
+**Zo werkt het:**
+- Tik op een kaart om hem open of dicht te vouwen.
+- Tik op een titel of een stapel om de kaarten uit te waaieren of weer op een stapel te leggen.
+- Met de ronde knoppen filter en sorteer je. De kaarten schuiven dan naar hun nieuwe plek.
+- De clubkiezer sluit je met het kruisje, naast het venster tikken of omlaag vegen.
+- Staat op je iPhone **Verminder beweging** aan (Instellingen > Toegankelijkheid > Beweging), dan verandert alles direct, zonder animatie.
+
 **Als app op je beginscherm:** tik in Safari op de deelknop en kies **Zet op beginscherm**.
 
 Na het eerste bezoek opent de webapp ook zonder internet. Je ziet dan de laatste data met **oud** erbij.
@@ -108,7 +115,7 @@ Het aantal Europese plekken kan veranderen. Pas dan `REGELS` in `motor/seizoen.p
 |---|---|
 | `motor/` | rekenmodel, databronnen en dagelijkse taak |
 | `widget/` | het script voor Scriptable |
-| `docs/` | wat online komt: de webapp (`index.html`, `stijl.css`, `app.js`, `sw.js`), voorspellingen, weetjes en testresultaten |
+| `docs/` | wat online komt: de webapp (`index.html`, `stijl.css`, `app.js`, `veer.js` voor de beweging, `sw.js`), voorspellingen, weetjes en testresultaten |
 | `data/` | archief met voorspellingen, de odds van vandaag en oude uitslagen (1993-2017) |
 | `tests/` | controles: `python -m pytest tests` en `node tests/test_widget.mjs` |
 

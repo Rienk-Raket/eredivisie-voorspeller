@@ -1,7 +1,7 @@
 // Service worker: een klein hulpscript dat de pagina bewaart, zodat de app ook zonder internet opent.
 // Met internet krijg je altijd de nieuwste versie. De bewaarde versie is alleen de reserve.
 const OPSLAG = "voorspeller"
-const PAGINA = ["./", "stijl.css", "app.js"]
+const PAGINA = ["./", "stijl.css", "veer.js", "app.js"]
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(OPSLAG).then(c => c.addAll(PAGINA.map(p => new Request(p, { cache: "no-cache" })))))
