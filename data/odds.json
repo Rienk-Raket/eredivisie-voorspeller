@@ -1,0 +1,96 @@
+{
+ "laatste_poging": "2026-12-26",
+ "opgehaald": "2026-12-26",
+ "duels": [
+  {
+   "thuis": "FC Twente Enschede",
+   "uit": "Fortuna Sittard",
+   "aftrap": "2027-01-08T19:00:00Z",
+   "kansen": [
+    0.79711,
+    0.12747,
+    0.07543
+   ]
+  },
+  {
+   "thuis": "Sparta Rotterdam",
+   "uit": "Excelsior",
+   "aftrap": "2027-01-09T15:30:00Z",
+   "kansen": [
+    0.436,
+    0.25725,
+    0.30675
+   ]
+  },
+  {
+   "thuis": "FC Zwolle",
+   "uit": "FC Utrecht",
+   "aftrap": "2027-01-09T17:45:00Z",
+   "kansen": [
+    0.32642,
+    0.26324,
+    0.41034
+   ]
+  },
+  {
+   "thuis": "Willem II",
+   "uit": "Ajax",
+   "aftrap": "2027-01-09T19:00:00Z",
+   "kansen": [
+    0.10302,
+    0.1541,
+    0.74288
+   ]
+  },
+  {
+   "thuis": "AZ Alkmaar",
+   "uit": "Heerenveen",
+   "aftrap": "2027-01-09T20:00:00Z",
+   "kansen": [
+    0.51291,
+    0.23392,
+    0.25317
+   ]
+  },
+  {
+   "thuis": "NEC Nijmegen",
+   "uit": "SC Cambuur",
+   "aftrap": "2027-01-10T11:15:00Z",
+   "kansen": [
+    0.58806,
+    0.20685,
+    0.20509
+   ]
+  },
+  {
+   "thuis": "ADO Den Haag",
+   "uit": "SC Telstar",
+   "aftrap": "2027-01-10T13:30:00Z",
+   "kansen": [
+    0.46663,
+    0.25727,
+    0.2761
+   ]
+  },
+  {
+   "thuis": "Feyenoord",
+   "uit": "PSV Eindhoven",
+   "aftrap": "2027-01-10T13:30:00Z",
+   "kansen": [
+    0.3571,
+    0.24008,
+    0.40283
+   ]
+  },
+  {
+   "thuis": "Groningen",
+   "uit": "Go Ahead Eagles",
+   "aftrap": "2027-01-10T15:45:00Z",
+   "kansen": [
+    0.53114,
+    0.22467,
+    0.24419
+   ]
+  }
+ ]
+}
