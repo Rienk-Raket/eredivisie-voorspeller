@@ -4,11 +4,11 @@
   "thuis": "FC Twente",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-01-08T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.7926,
-   "gelijk": 0.1321,
-   "uit": 0.0753
+   "thuis": 0.7922,
+   "gelijk": 0.1328,
+   "uit": 0.075
   },
   "procent": {
    "thuis": 79,
@@ -41,7 +41,7 @@
   "thuis": "Sparta",
   "uit": "Excelsior",
   "aftrap": "2027-01-09T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4328,
    "gelijk": 0.2594,
@@ -78,11 +78,11 @@
   "thuis": "PEC Zwolle",
   "uit": "FC Utrecht",
   "aftrap": "2027-01-09T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.3258,
-   "gelijk": 0.2635,
-   "uit": 0.4107
+   "thuis": 0.326,
+   "gelijk": 0.2634,
+   "uit": 0.4106
   },
   "procent": {
    "thuis": 33,
@@ -115,11 +115,11 @@
   "thuis": "Willem II",
   "uit": "Ajax",
   "aftrap": "2027-01-09T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.1031,
-   "gelijk": 0.1548,
-   "uit": 0.7421
+   "thuis": 0.1017,
+   "gelijk": 0.1552,
+   "uit": 0.7431
   },
   "procent": {
    "thuis": 10,
@@ -137,7 +137,7 @@
    },
    {
     "score": "0-3",
-    "kans": 0.0981
+    "kans": 0.098
    },
    {
     "score": "0-1",
@@ -152,11 +152,11 @@
   "thuis": "AZ",
   "uit": "Heerenveen",
   "aftrap": "2027-01-09T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.5115,
+   "thuis": 0.5137,
    "gelijk": 0.2347,
-   "uit": 0.2538
+   "uit": 0.2516
   },
   "procent": {
    "thuis": 51,
@@ -189,16 +189,16 @@
   "thuis": "NEC",
   "uit": "Cambuur",
   "aftrap": "2027-01-10T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.5859,
-   "gelijk": 0.2071,
-   "uit": 0.207
+   "thuis": 0.5937,
+   "gelijk": 0.2059,
+   "uit": 0.2004
   },
   "procent": {
-   "thuis": 58,
+   "thuis": 59,
    "gelijk": 21,
-   "uit": 21
+   "uit": 20
   },
   "verwachte_goals": {
    "thuis": 2.42,
@@ -226,11 +226,11 @@
   "thuis": "Feyenoord",
   "uit": "PSV",
   "aftrap": "2027-01-10T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.3536,
-   "gelijk": 0.239,
-   "uit": 0.4074
+   "thuis": 0.3519,
+   "gelijk": 0.2382,
+   "uit": 0.4099
   },
   "procent": {
    "thuis": 35,
@@ -263,7 +263,7 @@
   "thuis": "ADO Den Haag",
   "uit": "Telstar",
   "aftrap": "2027-01-10T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4656,
    "gelijk": 0.2567,
@@ -300,11 +300,11 @@
   "thuis": "FC Groningen",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-01-10T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.5288,
-   "gelijk": 0.227,
-   "uit": 0.2442
+   "thuis": 0.5282,
+   "gelijk": 0.2273,
+   "uit": 0.2445
   },
   "procent": {
    "thuis": 53,
@@ -337,7 +337,7 @@
   "thuis": "Telstar",
   "uit": "NEC",
   "aftrap": "2027-01-16T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2736,
    "gelijk": 0.2654,
@@ -374,7 +374,7 @@
   "thuis": "Excelsior",
   "uit": "Feyenoord",
   "aftrap": "2027-01-16T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2124,
    "gelijk": 0.2416,
@@ -411,7 +411,7 @@
   "thuis": "Heerenveen",
   "uit": "Sparta",
   "aftrap": "2027-01-16T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6287,
    "gelijk": 0.2115,
@@ -448,7 +448,7 @@
   "thuis": "ADO Den Haag",
   "uit": "PEC Zwolle",
   "aftrap": "2027-01-16T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3609,
    "gelijk": 0.2803,
@@ -485,7 +485,7 @@
   "thuis": "Fortuna Sittard",
   "uit": "PSV",
   "aftrap": "2027-01-16T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1003,
    "gelijk": 0.1594,
@@ -522,7 +522,7 @@
   "thuis": "FC Utrecht",
   "uit": "FC Twente",
   "aftrap": "2027-01-17T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2634,
    "gelijk": 0.2645,
@@ -559,7 +559,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "AZ",
   "aftrap": "2027-01-17T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2845,
    "gelijk": 0.2699,
@@ -596,7 +596,7 @@
   "thuis": "Ajax",
   "uit": "FC Groningen",
   "aftrap": "2027-01-17T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.664,
    "gelijk": 0.1973,
@@ -633,7 +633,7 @@
   "thuis": "Cambuur",
   "uit": "Willem II",
   "aftrap": "2027-01-17T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5852,
    "gelijk": 0.23,
@@ -670,7 +670,7 @@
   "thuis": "Excelsior",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-01-22T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4187,
    "gelijk": 0.2764,
@@ -707,7 +707,7 @@
   "thuis": "Ajax",
   "uit": "Telstar",
   "aftrap": "2027-01-23T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7367,
    "gelijk": 0.1625,
@@ -744,7 +744,7 @@
   "thuis": "FC Twente",
   "uit": "Heerenveen",
   "aftrap": "2027-01-23T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5398,
    "gelijk": 0.2486,
@@ -781,7 +781,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "Cambuur",
   "aftrap": "2027-01-24T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4862,
    "gelijk": 0.2528,
@@ -818,7 +818,7 @@
   "thuis": "Sparta",
   "uit": "FC Groningen",
   "aftrap": "2027-01-24T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.338,
    "gelijk": 0.2736,
@@ -855,7 +855,7 @@
   "thuis": "NEC",
   "uit": "Willem II",
   "aftrap": "2027-01-24T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7325,
    "gelijk": 0.1672,
@@ -892,7 +892,7 @@
   "thuis": "FC Utrecht",
   "uit": "Excelsior",
   "aftrap": "2027-01-29T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5417,
    "gelijk": 0.2441,
@@ -929,7 +929,7 @@
   "thuis": "Sparta",
   "uit": "Telstar",
   "aftrap": "2027-01-30T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4239,
    "gelijk": 0.2722,
@@ -966,7 +966,7 @@
   "thuis": "ADO Den Haag",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-01-30T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3065,
    "gelijk": 0.2724,
@@ -1003,7 +1003,7 @@
   "thuis": "Willem II",
   "uit": "PSV",
   "aftrap": "2027-01-30T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.0502,
    "gelijk": 0.0979,
@@ -1040,7 +1040,7 @@
   "thuis": "PEC Zwolle",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-01-30T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3972,
    "gelijk": 0.2822,
@@ -1077,7 +1077,7 @@
   "thuis": "Heerenveen",
   "uit": "Ajax",
   "aftrap": "2027-01-31T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3074,
    "gelijk": 0.2751,
@@ -1114,7 +1114,7 @@
   "thuis": "FC Twente",
   "uit": "Cambuur",
   "aftrap": "2027-01-31T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7244,
    "gelijk": 0.1645,
@@ -1140,7 +1140,7 @@
    },
    {
     "score": "2-0",
-    "kans": 0.0739
+    "kans": 0.074
    }
   ],
   "zekerheid": "hoog",
@@ -1151,7 +1151,7 @@
   "thuis": "AZ",
   "uit": "Feyenoord",
   "aftrap": "2027-01-31T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.385,
    "gelijk": 0.272,
@@ -1188,7 +1188,7 @@
   "thuis": "FC Groningen",
   "uit": "NEC",
   "aftrap": "2027-01-31T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3543,
    "gelijk": 0.2726,
@@ -1206,7 +1206,7 @@
   "top_scores": [
    {
     "score": "1-1",
-    "kans": 0.1026
+    "kans": 0.1027
    },
    {
     "score": "1-2",
@@ -1225,7 +1225,7 @@
   "thuis": "FC Twente",
   "uit": "Sparta",
   "aftrap": "2027-02-05T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7245,
    "gelijk": 0.1692,
@@ -1262,10 +1262,10 @@
   "thuis": "ADO Den Haag",
   "uit": "Excelsior",
   "aftrap": "2027-02-05T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.3442,
-   "gelijk": 0.2763,
+   "thuis": 0.3443,
+   "gelijk": 0.2762,
    "uit": 0.3795
   },
   "procent": {
@@ -1299,7 +1299,7 @@
   "thuis": "Feyenoord",
   "uit": "PEC Zwolle",
   "aftrap": "2027-02-07T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7012,
    "gelijk": 0.181,
@@ -1336,7 +1336,7 @@
   "thuis": "AZ",
   "uit": "FC Utrecht",
   "aftrap": "2027-02-07T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5291,
    "gelijk": 0.2497,
@@ -1362,7 +1362,7 @@
    },
    {
     "score": "2-0",
-    "kans": 0.0781
+    "kans": 0.078
    }
   ],
   "zekerheid": "midden",
@@ -1373,7 +1373,7 @@
   "thuis": "NEC",
   "uit": "Sparta",
   "aftrap": "2027-02-09T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.616,
    "gelijk": 0.2178,
@@ -1410,11 +1410,11 @@
   "thuis": "PSV",
   "uit": "ADO Den Haag",
   "aftrap": "2027-02-10T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.8949,
-   "gelijk": 0.0702,
-   "uit": 0.0349
+   "gelijk": 0.0701,
+   "uit": 0.035
   },
   "procent": {
    "thuis": 89,
@@ -1447,7 +1447,7 @@
   "thuis": "Cambuur",
   "uit": "FC Utrecht",
   "aftrap": "2027-02-12T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.332,
    "gelijk": 0.2655,
@@ -1484,7 +1484,7 @@
   "thuis": "Feyenoord",
   "uit": "NEC",
   "aftrap": "2027-02-13T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5261,
    "gelijk": 0.2459,
@@ -1521,7 +1521,7 @@
   "thuis": "FC Groningen",
   "uit": "AZ",
   "aftrap": "2027-02-13T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3206,
    "gelijk": 0.2733,
@@ -1558,7 +1558,7 @@
   "thuis": "PSV",
   "uit": "FC Twente",
   "aftrap": "2027-02-13T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6223,
    "gelijk": 0.211,
@@ -1595,10 +1595,10 @@
   "thuis": "Fortuna Sittard",
   "uit": "ADO Den Haag",
   "aftrap": "2027-02-13T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.5332,
-   "gelijk": 0.2502,
+   "thuis": 0.5331,
+   "gelijk": 0.2503,
    "uit": 0.2166
   },
   "procent": {
@@ -1632,7 +1632,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "PEC Zwolle",
   "aftrap": "2027-02-14T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4926,
    "gelijk": 0.2622,
@@ -1669,11 +1669,11 @@
   "thuis": "Excelsior",
   "uit": "Ajax",
   "aftrap": "2027-02-14T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1724,
-   "gelijk": 0.2261,
-   "uit": 0.6015
+   "gelijk": 0.2262,
+   "uit": 0.6014
   },
   "procent": {
    "thuis": 17,
@@ -1706,7 +1706,7 @@
   "thuis": "Willem II",
   "uit": "Sparta",
   "aftrap": "2027-02-14T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3039,
    "gelijk": 0.2776,
@@ -1732,7 +1732,7 @@
    },
    {
     "score": "0-1",
-    "kans": 0.0889
+    "kans": 0.0888
    }
   ],
   "zekerheid": "laag",
@@ -1743,7 +1743,7 @@
   "thuis": "Telstar",
   "uit": "Heerenveen",
   "aftrap": "2027-02-14T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2614,
    "gelijk": 0.2618,
@@ -1780,7 +1780,7 @@
   "thuis": "PEC Zwolle",
   "uit": "FC Groningen",
   "aftrap": "2027-02-19T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.333,
    "gelijk": 0.2764,
@@ -1817,10 +1817,10 @@
   "thuis": "PSV",
   "uit": "Cambuur",
   "aftrap": "2027-02-20T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.8604,
-   "gelijk": 0.0888,
+   "thuis": 0.8603,
+   "gelijk": 0.0889,
    "uit": 0.0508
   },
   "procent": {
@@ -1835,7 +1835,7 @@
   "top_scores": [
    {
     "score": "3-1",
-    "kans": 0.0716
+    "kans": 0.0717
    },
    {
     "score": "4-1",
@@ -1854,7 +1854,7 @@
   "thuis": "Feyenoord",
   "uit": "Telstar",
   "aftrap": "2027-02-20T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6935,
    "gelijk": 0.1817,
@@ -1891,7 +1891,7 @@
   "thuis": "FC Twente",
   "uit": "Excelsior",
   "aftrap": "2027-02-20T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7127,
    "gelijk": 0.1757,
@@ -1928,7 +1928,7 @@
   "thuis": "Heerenveen",
   "uit": "Willem II",
   "aftrap": "2027-02-20T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7414,
    "gelijk": 0.1625,
@@ -1965,7 +1965,7 @@
   "thuis": "FC Utrecht",
   "uit": "ADO Den Haag",
   "aftrap": "2027-02-21T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6316,
    "gelijk": 0.2103,
@@ -1987,7 +1987,7 @@
    },
    {
     "score": "1-1",
-    "kans": 0.0962
+    "kans": 0.0963
    },
    {
     "score": "2-0",
@@ -2002,7 +2002,7 @@
   "thuis": "Ajax",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-02-21T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6978,
    "gelijk": 0.1818,
@@ -2039,7 +2039,7 @@
   "thuis": "AZ",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-02-21T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6162,
    "gelijk": 0.2223,
@@ -2076,7 +2076,7 @@
   "thuis": "Fortuna Sittard",
   "uit": "FC Utrecht",
   "aftrap": "2027-02-26T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3404,
    "gelijk": 0.2788,
@@ -2113,7 +2113,7 @@
   "thuis": "Excelsior",
   "uit": "Heerenveen",
   "aftrap": "2027-02-27T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2659,
    "gelijk": 0.2652,
@@ -2150,7 +2150,7 @@
   "thuis": "Telstar",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-02-27T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3841,
    "gelijk": 0.2755,
@@ -2187,7 +2187,7 @@
   "thuis": "ADO Den Haag",
   "uit": "FC Twente",
   "aftrap": "2027-02-27T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1364,
    "gelijk": 0.1986,
@@ -2224,11 +2224,11 @@
   "thuis": "Willem II",
   "uit": "FC Groningen",
   "aftrap": "2027-02-27T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2249,
-   "gelijk": 0.254,
-   "uit": 0.5211
+   "gelijk": 0.2541,
+   "uit": 0.521
   },
   "procent": {
    "thuis": 23,
@@ -2261,7 +2261,7 @@
   "thuis": "Sparta",
   "uit": "PSV",
   "aftrap": "2027-02-28T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.0895,
    "gelijk": 0.1443,
@@ -2278,15 +2278,15 @@
   },
   "top_scores": [
    {
-    "score": "1-3",
-    "kans": 0.0819
-   },
-   {
     "score": "1-2",
     "kans": 0.0819
    },
    {
-    "score": "0-3",
+    "score": "1-3",
+    "kans": 0.0819
+   },
+   {
+    "score": "0-2",
     "kans": 0.073
    }
   ],
@@ -2298,7 +2298,7 @@
   "thuis": "Cambuur",
   "uit": "PEC Zwolle",
   "aftrap": "2027-02-28T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4521,
    "gelijk": 0.2648,
@@ -2335,7 +2335,7 @@
   "thuis": "Ajax",
   "uit": "Feyenoord",
   "aftrap": "2027-02-28T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4998,
    "gelijk": 0.2532,
@@ -2372,7 +2372,7 @@
   "thuis": "NEC",
   "uit": "AZ",
   "aftrap": "2027-02-28T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3974,
    "gelijk": 0.275,
@@ -2409,7 +2409,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "Excelsior",
   "aftrap": "2027-03-05T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4758,
    "gelijk": 0.2629,
@@ -2435,7 +2435,7 @@
    },
    {
     "score": "2-0",
-    "kans": 0.0705
+    "kans": 0.0704
    }
   ],
   "zekerheid": "midden",
@@ -2446,7 +2446,7 @@
   "thuis": "PSV",
   "uit": "FC Utrecht",
   "aftrap": "2027-03-06T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7859,
    "gelijk": 0.1331,
@@ -2483,7 +2483,7 @@
   "thuis": "FC Twente",
   "uit": "AZ",
   "aftrap": "2027-03-06T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5211,
    "gelijk": 0.2528,
@@ -2520,7 +2520,7 @@
   "thuis": "FC Groningen",
   "uit": "Telstar",
   "aftrap": "2027-03-06T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5269,
    "gelijk": 0.2464,
@@ -2557,7 +2557,7 @@
   "thuis": "Feyenoord",
   "uit": "Heerenveen",
   "aftrap": "2027-03-06T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.507,
    "gelijk": 0.2533,
@@ -2594,7 +2594,7 @@
   "thuis": "ADO Den Haag",
   "uit": "Ajax",
   "aftrap": "2027-03-07T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1246,
    "gelijk": 0.1887,
@@ -2631,16 +2631,16 @@
   "thuis": "PEC Zwolle",
   "uit": "Willem II",
   "aftrap": "2027-03-07T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5569,
-   "gelijk": 0.2466,
-   "uit": 0.1965
+   "gelijk": 0.2465,
+   "uit": 0.1966
   },
   "procent": {
    "thuis": 56,
-   "gelijk": 25,
-   "uit": 19
+   "gelijk": 24,
+   "uit": 20
   },
   "verwachte_goals": {
    "thuis": 1.7,
@@ -2668,7 +2668,7 @@
   "thuis": "Sparta",
   "uit": "Cambuur",
   "aftrap": "2027-03-07T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4253,
    "gelijk": 0.2644,
@@ -2705,7 +2705,7 @@
   "thuis": "Fortuna Sittard",
   "uit": "NEC",
   "aftrap": "2027-03-07T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2882,
    "gelijk": 0.2732,
@@ -2742,7 +2742,7 @@
   "thuis": "Heerenveen",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-03-12T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5988,
    "gelijk": 0.2268,
@@ -2779,7 +2779,7 @@
   "thuis": "FC Utrecht",
   "uit": "FC Groningen",
   "aftrap": "2027-03-13T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4585,
    "gelijk": 0.2628,
@@ -2816,7 +2816,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "Feyenoord",
   "aftrap": "2027-03-13T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2443,
    "gelijk": 0.2526,
@@ -2853,7 +2853,7 @@
   "thuis": "Telstar",
   "uit": "PSV",
   "aftrap": "2027-03-13T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.094,
    "gelijk": 0.1474,
@@ -2890,7 +2890,7 @@
   "thuis": "Cambuur",
   "uit": "ADO Den Haag",
   "aftrap": "2027-03-14T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5285,
    "gelijk": 0.2448,
@@ -2927,7 +2927,7 @@
   "thuis": "Excelsior",
   "uit": "NEC",
   "aftrap": "2027-03-14T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2792,
    "gelijk": 0.2671,
@@ -2964,7 +2964,7 @@
   "thuis": "AZ",
   "uit": "Sparta",
   "aftrap": "2027-03-14T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6468,
    "gelijk": 0.2066,
@@ -3001,7 +3001,7 @@
   "thuis": "Ajax",
   "uit": "PEC Zwolle",
   "aftrap": "2027-03-14T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7438,
    "gelijk": 0.1616,
@@ -3038,7 +3038,7 @@
   "thuis": "Willem II",
   "uit": "FC Twente",
   "aftrap": "2027-03-14T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1089,
    "gelijk": 0.1792,
@@ -3075,7 +3075,7 @@
   "thuis": "FC Utrecht",
   "uit": "Sparta",
   "aftrap": "2027-03-19T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5573,
    "gelijk": 0.2385,
@@ -3112,7 +3112,7 @@
   "thuis": "ADO Den Haag",
   "uit": "Willem II",
   "aftrap": "2027-03-20T15:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4885,
    "gelijk": 0.2649,
@@ -3149,7 +3149,7 @@
   "thuis": "Telstar",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-03-20T17:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4103,
    "gelijk": 0.2784,
@@ -3175,7 +3175,7 @@
    },
    {
     "score": "1-0",
-    "kans": 0.0827
+    "kans": 0.0826
    }
   ],
   "zekerheid": "laag",
@@ -3186,7 +3186,7 @@
   "thuis": "FC Groningen",
   "uit": "PSV",
   "aftrap": "2027-03-20T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1304,
    "gelijk": 0.1824,
@@ -3223,7 +3223,7 @@
   "thuis": "PEC Zwolle",
   "uit": "Heerenveen",
   "aftrap": "2027-03-20T20:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2493,
    "gelijk": 0.2648,
@@ -3260,7 +3260,7 @@
   "thuis": "Feyenoord",
   "uit": "Cambuur",
   "aftrap": "2027-03-21T11:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7007,
    "gelijk": 0.1747,
@@ -3297,7 +3297,7 @@
   "thuis": "AZ",
   "uit": "Excelsior",
   "aftrap": "2027-03-21T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6325,
    "gelijk": 0.2132,
@@ -3334,7 +3334,7 @@
   "thuis": "FC Twente",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-03-21T13:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6764,
    "gelijk": 0.1916,
@@ -3371,11 +3371,11 @@
   "thuis": "NEC",
   "uit": "Ajax",
   "aftrap": "2027-03-21T15:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2931,
-   "gelijk": 0.271,
-   "uit": 0.4359
+   "gelijk": 0.2711,
+   "uit": 0.4358
   },
   "procent": {
    "thuis": 29,
@@ -3408,7 +3408,7 @@
   "thuis": "Fortuna Sittard",
   "uit": "Feyenoord",
   "aftrap": "2027-04-03T14:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2212,
    "gelijk": 0.2494,
@@ -3445,7 +3445,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "NEC",
   "aftrap": "2027-04-03T16:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.316,
    "gelijk": 0.272,
@@ -3482,7 +3482,7 @@
   "thuis": "PSV",
   "uit": "AZ",
   "aftrap": "2027-04-03T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7047,
    "gelijk": 0.1738,
@@ -3519,7 +3519,7 @@
   "thuis": "Cambuur",
   "uit": "Telstar",
   "aftrap": "2027-04-03T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4409,
    "gelijk": 0.2636,
@@ -3537,7 +3537,7 @@
   "top_scores": [
    {
     "score": "1-1",
-    "kans": 0.0898
+    "kans": 0.0899
    },
    {
     "score": "2-1",
@@ -3556,7 +3556,7 @@
   "thuis": "Excelsior",
   "uit": "PEC Zwolle",
   "aftrap": "2027-04-03T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4501,
    "gelijk": 0.2715,
@@ -3593,7 +3593,7 @@
   "thuis": "Willem II",
   "uit": "FC Utrecht",
   "aftrap": "2027-04-04T10:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.209,
    "gelijk": 0.2484,
@@ -3630,11 +3630,11 @@
   "thuis": "Heerenveen",
   "uit": "FC Groningen",
   "aftrap": "2027-04-04T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5345,
-   "gelijk": 0.2443,
-   "uit": 0.2212
+   "gelijk": 0.2442,
+   "uit": 0.2213
   },
   "procent": {
    "thuis": 54,
@@ -3667,11 +3667,11 @@
   "thuis": "Sparta",
   "uit": "ADO Den Haag",
   "aftrap": "2027-04-04T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5086,
-   "gelijk": 0.2553,
-   "uit": 0.2361
+   "gelijk": 0.2552,
+   "uit": 0.2362
   },
   "procent": {
    "thuis": 51,
@@ -3704,7 +3704,7 @@
   "thuis": "Ajax",
   "uit": "FC Twente",
   "aftrap": "2027-04-04T14:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4541,
    "gelijk": 0.2702,
@@ -3741,7 +3741,7 @@
   "thuis": "FC Groningen",
   "uit": "Excelsior",
   "aftrap": "2027-04-09T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5198,
    "gelijk": 0.25,
@@ -3778,7 +3778,7 @@
   "thuis": "Cambuur",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-04-10T14:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4195,
    "gelijk": 0.2698,
@@ -3796,7 +3796,7 @@
   "top_scores": [
    {
     "score": "1-1",
-    "kans": 0.1011
+    "kans": 0.1012
    },
    {
     "score": "2-1",
@@ -3815,7 +3815,7 @@
   "thuis": "PEC Zwolle",
   "uit": "PSV",
   "aftrap": "2027-04-10T16:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.0875,
    "gelijk": 0.1461,
@@ -3852,7 +3852,7 @@
   "thuis": "Sparta",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-04-10T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3758,
    "gelijk": 0.2758,
@@ -3889,7 +3889,7 @@
   "thuis": "ADO Den Haag",
   "uit": "Feyenoord",
   "aftrap": "2027-04-11T10:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1546,
    "gelijk": 0.2082,
@@ -3907,7 +3907,7 @@
   "top_scores": [
    {
     "score": "1-2",
-    "kans": 0.0917
+    "kans": 0.0918
    },
    {
     "score": "1-3",
@@ -3926,7 +3926,7 @@
   "thuis": "NEC",
   "uit": "Heerenveen",
   "aftrap": "2027-04-11T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4161,
    "gelijk": 0.2734,
@@ -3963,7 +3963,7 @@
   "thuis": "FC Utrecht",
   "uit": "Ajax",
   "aftrap": "2027-04-11T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2448,
    "gelijk": 0.2589,
@@ -4000,10 +4000,10 @@
   "thuis": "Willem II",
   "uit": "AZ",
   "aftrap": "2027-04-11T14:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.1513,
-   "gelijk": 0.2171,
+   "thuis": 0.1514,
+   "gelijk": 0.217,
    "uit": 0.6316
   },
   "procent": {
@@ -4037,7 +4037,7 @@
   "thuis": "Telstar",
   "uit": "FC Twente",
   "aftrap": "2027-04-11T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1839,
    "gelijk": 0.2311,
@@ -4074,7 +4074,7 @@
   "thuis": "FC Twente",
   "uit": "NEC",
   "aftrap": "2027-04-23T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5592,
    "gelijk": 0.2392,
@@ -4111,11 +4111,11 @@
   "thuis": "AZ",
   "uit": "Cambuur",
   "aftrap": "2027-04-24T14:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6453,
-   "gelijk": 0.2015,
-   "uit": 0.1532
+   "gelijk": 0.2014,
+   "uit": 0.1533
   },
   "procent": {
    "thuis": 65,
@@ -4148,7 +4148,7 @@
   "thuis": "Fortuna Sittard",
   "uit": "FC Groningen",
   "aftrap": "2027-04-24T16:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.362,
    "gelijk": 0.2779,
@@ -4185,7 +4185,7 @@
   "thuis": "Feyenoord",
   "uit": "Sparta",
   "aftrap": "2027-04-24T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7014,
    "gelijk": 0.1788,
@@ -4222,7 +4222,7 @@
   "thuis": "PEC Zwolle",
   "uit": "Telstar",
   "aftrap": "2027-04-24T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4189,
    "gelijk": 0.2744,
@@ -4259,7 +4259,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "FC Utrecht",
   "aftrap": "2027-04-25T10:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3714,
    "gelijk": 0.2743,
@@ -4296,10 +4296,10 @@
   "thuis": "Excelsior",
   "uit": "Willem II",
   "aftrap": "2027-04-25T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.5808,
-   "gelijk": 0.2356,
+   "thuis": 0.5807,
+   "gelijk": 0.2357,
    "uit": 0.1836
   },
   "procent": {
@@ -4333,7 +4333,7 @@
   "thuis": "PSV",
   "uit": "Ajax",
   "aftrap": "2027-04-25T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5989,
    "gelijk": 0.2192,
@@ -4370,7 +4370,7 @@
   "thuis": "Heerenveen",
   "uit": "ADO Den Haag",
   "aftrap": "2027-04-25T14:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6964,
    "gelijk": 0.1811,
@@ -4407,7 +4407,7 @@
   "thuis": "Excelsior",
   "uit": "Cambuur",
   "aftrap": "2027-04-30T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4417,
    "gelijk": 0.2603,
@@ -4444,10 +4444,10 @@
   "thuis": "Feyenoord",
   "uit": "Willem II",
   "aftrap": "2027-05-01T14:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.8026,
-   "gelijk": 0.1277,
+   "thuis": 0.8025,
+   "gelijk": 0.1278,
    "uit": 0.0697
   },
   "procent": {
@@ -4481,7 +4481,7 @@
   "thuis": "Heerenveen",
   "uit": "FC Utrecht",
   "aftrap": "2027-05-01T16:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5104,
    "gelijk": 0.2527,
@@ -4518,7 +4518,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "PSV",
   "aftrap": "2027-05-01T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.113,
    "gelijk": 0.1666,
@@ -4555,7 +4555,7 @@
   "thuis": "NEC",
   "uit": "PEC Zwolle",
   "aftrap": "2027-05-01T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6163,
    "gelijk": 0.2206,
@@ -4573,7 +4573,7 @@
   "top_scores": [
    {
     "score": "1-1",
-    "kans": 0.1004
+    "kans": 0.1005
    },
    {
     "score": "2-1",
@@ -4592,7 +4592,7 @@
   "thuis": "Telstar",
   "uit": "AZ",
   "aftrap": "2027-05-02T10:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.245,
    "gelijk": 0.2601,
@@ -4629,7 +4629,7 @@
   "thuis": "Sparta",
   "uit": "FC Twente",
   "aftrap": "2027-05-02T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1779,
    "gelijk": 0.2289,
@@ -4666,7 +4666,7 @@
   "thuis": "FC Groningen",
   "uit": "ADO Den Haag",
   "aftrap": "2027-05-02T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6114,
    "gelijk": 0.2181,
@@ -4703,11 +4703,11 @@
   "thuis": "Ajax",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-05-02T14:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7174,
-   "gelijk": 0.1752,
-   "uit": 0.1074
+   "gelijk": 0.1751,
+   "uit": 0.1075
   },
   "procent": {
    "thuis": 72,
@@ -4740,7 +4740,7 @@
   "thuis": "ADO Den Haag",
   "uit": "NEC",
   "aftrap": "2027-05-08T14:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2097,
    "gelijk": 0.2436,
@@ -4766,7 +4766,7 @@
    },
    {
     "score": "0-2",
-    "kans": 0.0778
+    "kans": 0.0777
    }
   ],
   "zekerheid": "midden",
@@ -4777,7 +4777,7 @@
   "thuis": "PEC Zwolle",
   "uit": "Sparta",
   "aftrap": "2027-05-08T16:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4266,
    "gelijk": 0.2744,
@@ -4814,7 +4814,7 @@
   "thuis": "PSV",
   "uit": "Excelsior",
   "aftrap": "2027-05-08T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.8522,
    "gelijk": 0.0962,
@@ -4851,7 +4851,7 @@
   "thuis": "Willem II",
   "uit": "Telstar",
   "aftrap": "2027-05-08T18:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2974,
    "gelijk": 0.2759,
@@ -4877,7 +4877,7 @@
    },
    {
     "score": "0-1",
-    "kans": 0.0904
+    "kans": 0.0903
    }
   ],
   "zekerheid": "laag",
@@ -4888,7 +4888,7 @@
   "thuis": "Fortuna Sittard",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-05-08T19:00:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4009,
    "gelijk": 0.2772,
@@ -4925,7 +4925,7 @@
   "thuis": "FC Utrecht",
   "uit": "Feyenoord",
   "aftrap": "2027-05-09T10:15:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2969,
    "gelijk": 0.2647,
@@ -4962,7 +4962,7 @@
   "thuis": "Cambuur",
   "uit": "Heerenveen",
   "aftrap": "2027-05-09T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2671,
    "gelijk": 0.254,
@@ -4999,7 +4999,7 @@
   "thuis": "AZ",
   "uit": "Ajax",
   "aftrap": "2027-05-09T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3233,
    "gelijk": 0.2777,
@@ -5036,7 +5036,7 @@
   "thuis": "FC Twente",
   "uit": "FC Groningen",
   "aftrap": "2027-05-09T14:45:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6414,
    "gelijk": 0.207,
@@ -5073,7 +5073,7 @@
   "thuis": "AZ",
   "uit": "PEC Zwolle",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.6465,
    "gelijk": 0.2094,
@@ -5110,7 +5110,7 @@
   "thuis": "Go Ahead Eagles",
   "uit": "Heerenveen",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.3017,
    "gelijk": 0.2708,
@@ -5147,7 +5147,7 @@
   "thuis": "FC Twente",
   "uit": "Feyenoord",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4753,
    "gelijk": 0.2587,
@@ -5169,7 +5169,7 @@
    },
    {
     "score": "2-1",
-    "kans": 0.0882
+    "kans": 0.0881
    },
    {
     "score": "1-2",
@@ -5184,7 +5184,7 @@
   "thuis": "Ajax",
   "uit": "Sparta",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7441,
    "gelijk": 0.1594,
@@ -5221,7 +5221,7 @@
   "thuis": "Excelsior",
   "uit": "ADO Den Haag",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5254,
    "gelijk": 0.2491,
@@ -5258,7 +5258,7 @@
   "thuis": "PSV",
   "uit": "NEC",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.7384,
    "gelijk": 0.157,
@@ -5295,10 +5295,10 @@
   "thuis": "Fortuna Sittard",
   "uit": "Willem II",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.5869,
-   "gelijk": 0.2363,
+   "thuis": 0.5868,
+   "gelijk": 0.2364,
    "uit": 0.1768
   },
   "procent": {
@@ -5317,7 +5317,7 @@
    },
    {
     "score": "1-0",
-    "kans": 0.1103
+    "kans": 0.1102
    },
    {
     "score": "2-0",
@@ -5332,7 +5332,7 @@
   "thuis": "FC Utrecht",
   "uit": "Telstar",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5488,
    "gelijk": 0.24,
@@ -5369,7 +5369,7 @@
   "thuis": "FC Groningen",
   "uit": "Cambuur",
   "aftrap": "2027-05-16T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.5303,
    "gelijk": 0.2389,
@@ -5406,7 +5406,7 @@
   "thuis": "NEC",
   "uit": "FC Utrecht",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4952,
    "gelijk": 0.2568,
@@ -5443,7 +5443,7 @@
   "thuis": "Heerenveen",
   "uit": "PSV",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1861,
    "gelijk": 0.2264,
@@ -5480,7 +5480,7 @@
   "thuis": "Sparta",
   "uit": "Fortuna Sittard",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4023,
    "gelijk": 0.2792,
@@ -5517,10 +5517,10 @@
   "thuis": "Cambuur",
   "uit": "Ajax",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
-   "thuis": 0.1706,
-   "gelijk": 0.2148,
+   "thuis": 0.1707,
+   "gelijk": 0.2147,
    "uit": 0.6146
   },
   "procent": {
@@ -5554,7 +5554,7 @@
   "thuis": "PEC Zwolle",
   "uit": "FC Twente",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1751,
    "gelijk": 0.2318,
@@ -5576,7 +5576,7 @@
    },
    {
     "score": "0-2",
-    "kans": 0.1011
+    "kans": 0.101
    },
    {
     "score": "1-2",
@@ -5591,7 +5591,7 @@
   "thuis": "Feyenoord",
   "uit": "FC Groningen",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.612,
    "gelijk": 0.2164,
@@ -5628,7 +5628,7 @@
   "thuis": "ADO Den Haag",
   "uit": "AZ",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.1862,
    "gelijk": 0.2343,
@@ -5654,7 +5654,7 @@
    },
    {
     "score": "0-2",
-    "kans": 0.0888
+    "kans": 0.0887
    }
   ],
   "zekerheid": "midden",
@@ -5665,7 +5665,7 @@
   "thuis": "Telstar",
   "uit": "Excelsior",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.4249,
    "gelijk": 0.2727,
@@ -5702,7 +5702,7 @@
   "thuis": "Willem II",
   "uit": "Go Ahead Eagles",
   "aftrap": "2027-05-23T12:30:00+00:00",
-  "voorspeld_op": "2026-12-30T12:52:14+00:00",
+  "voorspeld_op": "2026-12-31T13:09:13+00:00",
   "kansen": {
    "thuis": 0.2564,
    "gelijk": 0.2665,
